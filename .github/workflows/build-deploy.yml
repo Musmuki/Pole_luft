@@ -44,6 +44,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .cloudflare-refresh
           git add .cloudflare-refresh
-          git commit -m "chore: refresh air and pollen data [skip ci]"
+          git commit -m "chore: refresh air and pollen data"
           git push origin HEAD:main
           echo "Pushed refresh marker; Cloudflare Git integration should rebuild."
