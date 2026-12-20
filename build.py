@@ -21,9 +21,9 @@ TZ = ZoneInfo("Europe/Berlin")
 UA = {"User-Agent": "pollen-luft-site/0.2"}
 ROOT = Path(__file__).parent
 OUT = ROOT / "site"
-# GitHub Pages passes SITE_URL; Cloudflare Pages provides CF_PAGES_URL at build time.
+# Never use CF_PAGES_URL here: it is the temporary per-deployment address, which Cloudflare marks noindex.
 # Explicit SITE_URL wins when switching to a custom domain.
-SITE_URL = (os.environ.get("SITE_URL") or os.environ.get("CF_PAGES_URL") or "").rstrip("/")
+SITE_URL = (os.environ.get("SITE_URL") or "https://pole-luft.pages.dev").rstrip("/")
 SITE_NAME = "Pollen & Luft heute"
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")   # e.g. /Pole_luft on GitHub Pages
 
