@@ -23,7 +23,7 @@ ROOT = Path(__file__).parent
 OUT = ROOT / "site"
 # Never use CF_PAGES_URL here: it is the temporary per-deployment address, which Cloudflare marks noindex.
 # Explicit SITE_URL wins when switching to a custom domain.
-SITE_URL = (os.environ.get("SITE_URL") or "https://pole-luft.pages.dev").rstrip("/")
+SITE_URL = (os.environ.get("SITE_URL") or "https://pollen-luft.pages.dev").rstrip("/")
 SITE_NAME = "Pollen & Luft heute"
 BASE = os.environ.get("BASE_PATH", "").rstrip("/")   # e.g. /Pole_luft on GitHub Pages
 
@@ -201,6 +201,8 @@ def main():
         for f in static.iterdir():
             if f.is_file():
                 shutil.copy(f, OUT / f.name)
+    if "pole-luft.pages.dev" in os.environ.get("CF_PAGES_URL", ""):   # old project: send everybody to the new address
+        (OUT / "_redirects").write_text(f"/* {SITE_URL}/:splat 301\n", encoding="utf-8")
     if SITE_URL:
         urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built]
         (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

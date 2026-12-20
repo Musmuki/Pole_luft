@@ -16,7 +16,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import urllib.request, json, sys
-          base = "https://pole-luft.pages.dev"
+          base = "https://pollen-luft.pages.dev"
           checks = [
             ("/", ["<html", "Pollen"]),
             ("/sitemap.xml", ["<urlset"]),
