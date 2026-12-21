@@ -18,6 +18,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from articles import ARTICLES
+
 TZ = ZoneInfo("Europe/Berlin")
 UA = {"User-Agent": "pollen-luft-site/0.2"}
 ROOT = Path(__file__).parent
@@ -203,7 +205,8 @@ def bio_section(name, bio, head):
             f'<p class="meta">Deutscher Wetterdienst, Biowetter-Vorhersage für die Region {html.escape(zone)}, Stand {html.escape(str(updated))}. '
             f'Heute = Nachmittag; morgen und übermorgen = der ungünstigere Tagesteil. Das ist eine Einschätzung des Wetterdienstes, '
             f'wie das Wetter wetterfühlige Menschen belasten kann. Wie stark solche Wettereinflüsse wirken, ist wissenschaftlich '
-            f'nicht eindeutig belegt. Keine medizinische Beratung.</p></section>')
+            f'nicht eindeutig belegt. Keine medizinische Beratung. '
+            f'Mehr dazu: <a href="{BASE}/luftionen/">Luftionen – was ist dran an der Ionen-Wirkung?</a></p></section>')
 
 
 def uv_section(uv, head):
@@ -339,9 +342,15 @@ def main():
                     + "".join(f'<li><a href="{BASE}/{c["slug"]}/">{html.escape(c["name"])}</a></li>' for c in sorted(cs, key=lambda c: c["name"]))
                     + "</ul></section>" for s, cs in sorted(by_state.items()))
     index = (f'<h1>Pollenflug und Luftqualität heute</h1><p class="sub">Für {len(built)} Orte in Deutschland, aus den offenen Daten '
-             f'des Deutschen Wetterdienstes und des Umweltbundesamts. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>{lists}')
+             f'des Deutschen Wetterdienstes und des Umweltbundesamts. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>{lists}'
+             + '<section><h2>Hintergrund</h2><ul>'
+             + "".join(f'<li><a href="{BASE}/{s}/">{html.escape(t)}</a></li>' for s, (t, _, _) in ARTICLES.items())
+             + '</ul></section>')
     (OUT / "index.html").write_text(page(SITE_NAME, "Pollenflug-Vorhersage und aktuelle Luftqualität für Orte in Deutschland, "
                                          "amtliche Daten, automatisch aktualisiert.", "/", index), encoding="utf-8")
+    for slug, (a_title, a_desc, a_body) in ARTICLES.items():   # hand-written explainer pages
+        (OUT / slug).mkdir()
+        (OUT / slug / "index.html").write_text(page(a_title, a_desc, f"/{slug}/", a_body.replace("{base}", BASE)), encoding="utf-8")
     static = ROOT / "static"   # e.g. the Google Search Console verification file
     if static.exists():
         for f in static.iterdir():
@@ -350,7 +359,7 @@ def main():
     if "pole-luft.pages.dev" in os.environ.get("CF_PAGES_URL", ""):   # old project: send everybody to the new address
         (OUT / "_redirects").write_text(f"/* {SITE_URL}/:splat 301\n", encoding="utf-8")
     if SITE_URL:
-        urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built]
+        urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built] + [f"{SITE_URL}/{s}/" for s in ARTICLES]
         (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                          + "".join(f"<url><loc>{u}</loc><lastmod>{now.isoformat(timespec='minutes')}</lastmod></url>" for u in urls)
                                          + "</urlset>", encoding="utf-8")
