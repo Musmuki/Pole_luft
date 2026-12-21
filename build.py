@@ -34,6 +34,7 @@ POLLEN_LEVELS = {"0": ("keine", 0), "0-1": ("keine bis gering", 1), "1": ("gerin
                  "2": ("mittel", 4), "2-3": ("mittel bis hoch", 5), "3": ("hoch", 6)}
 AIR_COMPONENTS = {1: "Feinstaub PM₁₀", 9: "Feinstaub PM₂,₅", 5: "Stickstoffdioxid NO₂", 3: "Ozon O₃"}
 AIR_INDEX = ["sehr gut", "gut", "mäßig", "schlecht", "sehr schlecht"]
+STATION_KIND = {"Verkehr": "an einer viel befahrenen Straße", "Hintergrund": "abseits großer Straßen", "Industrie": "nahe Industrie"}
 WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 
@@ -146,7 +147,7 @@ def city_page(city, pol, pollen_updated, air, now):
                     f'Vorhersage vom {html.escape(str(pollen_updated))}. Die Stufen beschreiben die Pollenmenge in der Luft, '
                     f'nicht wie stark jemand reagiert.</p></section>')
     if air:
-        st, a = air
+        st, a = air[0][0]["name"], air[0][1]
         parts = "".join(f'<li><span>{html.escape(n)}</span><span>{v} µg/m³</span><span class="lvl a{i}">{air_class(i)}</span></li>'
                         for n, v, i in a["parts"])
         t = a["time"]
@@ -155,6 +156,15 @@ def city_page(city, pol, pollen_updated, air, now):
                     f'{" (noch nicht alle Werte gemeldet)" if a["incomplete"] else ""}</p><ul class="parts">{parts}</ul>'
                     f'<p class="meta">Umweltbundesamt, Luftqualitätsindex (fünf Stufen von „sehr gut“ bis „sehr schlecht“). '
                     f'Die Gesamtstufe richtet sich nach dem schlechtesten gemessenen Stoff.</p></section>')
+    if len(air) > 1:   # several stations: show the difference between busy roads and quieter areas
+        rows = "".join(f'<tr><th scope="row">{html.escape(s["name"])}</th><td>{html.escape(STATION_KIND.get(s.get("type"), "Messstation"))}</td>'
+                       f'<td><span class="lvl a{a["index"]}">{air_class(a["index"])}</span></td>'
+                       f'<td>{next((f"{v} µg/m³" for n, v, _ in a["parts"] if "NO₂" in n), "–")}</td></tr>'
+                       for s, a in air)
+        body.append(f'<section><h2>Alle Messstationen in {html.escape(name)}</h2><table><thead><tr><th>Station</th><th>Lage</th>'
+                    f'<th>Luft</th><th>NO₂</th></tr></thead><tbody>{rows}</tbody></table>'
+                    f'<p class="meta">Stickstoffdioxid (NO₂) kommt vor allem aus dem Straßenverkehr: an viel befahrenen Straßen ist er meist '
+                    f'deutlich höher als in ruhigeren Lagen. Letzte gemeldete Stunde je Station.</p></section>')
     if pol:
         title = f"Pollenflug und Luftqualität heute in {name}"
         desc = f"Pollenflug-Vorhersage (DWD) und aktuelle Luftqualität (Umweltbundesamt) für {name}, automatisch aktualisiert."
@@ -189,7 +199,7 @@ def main():
         c["slug"] = slug
         reg = regions.get(f'{c["state"]}|{c["name"]}')
         pol = pollen_parts.get((reg["region_id"], reg["partregion_id"])) if reg and reg.get("sure") else None
-        st_air = next(((s["name"], air[s["id"]]) for s in c["stations"] if s["id"] in air), None)
+        st_air = [(s, air[s["id"]]) for s in c["stations"] if s["id"] in air]
         if not st_air:
             continue   # pollen alone is the same for a whole region: no near-duplicate pages
         (OUT / c["slug"]).mkdir()

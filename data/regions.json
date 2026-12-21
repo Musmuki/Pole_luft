@@ -3114,10 +3114,10 @@
   "sure": false
  },
  "SN|Leipzig": {
-  "region_id": null,
-  "partregion_id": null,
-  "source": "DWD publishes no official district list for its part regions (checked 2026-11-19, see PIRO_SOURCE.md); not guessed",
-  "sure": false
+  "region_id": 80,
+  "partregion_id": 81,
+  "source": "DWD s31fg.json splits Saxony into Tiefland Sachsen (81) and Mittelgebirge Sachsen (82). Leipzig lies in the Leipziger Tieflandsbucht (~110 m), far from the Erzgebirge/Vogtland/Lausitz uplands; assigned 2026-12-21 by hand for Leipzig only",
+  "sure": true
  },
  "SN|Liebschützberg": {
   "region_id": null,
