@@ -89,7 +89,7 @@ Das sind Selbstauskünfte: Sie zeigen, wie viele Menschen einen Zusammenhang sp�
 <li>Bei Kopfschmerz oder Migräne: als <strong>Hinweis</strong> nehmen, nicht als Vorhersage. Ein eigenes Beschwerde-Tagebuch zeigt besser, ob das Wetter bei einem selbst wirklich eine Rolle spielt.</li>
 <li>Bei anhaltenden oder starken Beschwerden: ärztlich abklären lassen, statt sie dem Wetter zuzuschreiben.</li>
 </ul>
-<p>Das aktuelle Biowetter für Ihre Region steht auf den <a href="{base}/">Stadtseiten</a>. Eine verwandte, aber kaum belegte Idee erklärt die Seite <a href="{base}/luftionen/">Luftionen – was ist dran?</a></p>
+<p>Das aktuelle Biowetter für Ihre Region steht auf den <a href="{base}/">Stadtseiten</a>.</p>
 <p class="meta">Keine medizinische Beratung. Diese Seite fasst veröffentlichte Studien zusammen; sie ist nicht von einer Ärztin oder einem Arzt geprüft.</p></section>
 """
 
@@ -98,8 +98,6 @@ ARTICLES = {
                   "Biowetter des Deutschen Wetterdienstes: Was es misst, wie viele Menschen wetterfühlig sind und was Studien zu Hitze, "
                   "Kopfschmerz und Gelenkschmerzen wirklich zeigen – mit Quellen.",
                   BIOWETTER),
-    "luftionen": ("Luftionen: Was ist dran an der Ionen-Wirkung?",
-                  "Machen negative Luftionen gute Laune und positive Ionen Kopfschmerzen? Was Studien seit den 1970er-Jahren zeigen – "
-                  "vom Föhn bis zum Ionisator, mit Quellen.",
-                  LUFTIONEN),
 }
+# LUFTIONEN is kept but NOT published (Pascal, 2026-12-21: "just biowetter"). To publish it, add:
+#   "luftionen": ("Luftionen: Was ist dran an der Ionen-Wirkung?", "<description>", LUFTIONEN),
