@@ -70,6 +70,50 @@ def load_pollen():
     return d.get("last_update"), parts
 
 
+DWD = "https://opendata.dwd.de/climate_environment/health/alerts/"
+# Biowetter zones are named after states; only states lying wholly in one zone are used (NI, ST, BW, BY are split: no guess).
+BIO_ZONE_BY_STATE = {"SH": "Schleswig-Holstein", "HH": "Schleswig-Holstein", "HB": "Schleswig-Holstein", "MV": "Mecklenburg",
+                     "NW": "Nordrhein-Westfalen", "BE": "Berlin, Brandenburg", "BB": "Berlin, Brandenburg",
+                     "TH": "Thüringen", "SN": "Thüringen", "HE": "Hessen", "RP": "Hessen", "SL": "Hessen"}
+BIO_SHORT = {"Wettereinfluss auf das allgemeine Befinden": "Allgemeines Befinden",
+             "Wettereinfluss auf Herz- und Kreislaufgeschehen (hypotone Form)": "Kreislauf bei niedrigem Blutdruck",
+             "Wettereinfluss auf Herz- und Kreislaufgeschehen (hypertone Form)": "Herz und Kreislauf bei hohem Blutdruck",
+             "Wettereinfluss auf entzündliche rheumatische Beschwerden": "Entzündliches Rheuma",
+             "Wettereinfluss auf degenerative rheumatische Beschwerden": "Gelenkverschleiß (Arthrose)",
+             "Wettereinfluss auf Asthma": "Asthma", "Thermische Belastung": "Wärme- oder Kältebelastung"}
+BIO_SUB = {"Kopfschmerz- bzw. Migräneanfälligkeit": "Kopfschmerz und Migräne", "Schlafqualität": "Schlaf"}
+UV_LEVELS = [(2, "niedrig", 1), (5, "mäßig", 2), (7, "hoch", 4), (10, "sehr hoch", 5), (99, "extrem", 6)]
+
+
+def bio_step(value):
+    v = (value or "").lower()
+    for words, step in ((("extrem",), 6), (("hoch", "stark"), 5), (("mäßig", "mittel"), 3), (("gering", "schwach"), 2), (("kein",), 0)):
+        if any(w in v for w in words):
+            return step
+    return None
+
+
+def load_bio():
+    d = get_json(DWD + "biowetter.json")
+    zones = {}
+    for z in d["zone"]:
+        rows = {}
+        for slot in ("today_afternoon", "tomorrow_morning", "tomorrow_afternoon", "dayafter_to_morning", "dayafter_to_afternoon"):
+            for e in z.get(slot, {}).get("effect", []):
+                items = [(BIO_SHORT.get(e["name"]), e.get("value"))]
+                items += [(BIO_SUB.get(s["name"]), s.get("value")) for s in e.get("subeffect", [])]
+                for label, value in items:
+                    if label:
+                        rows.setdefault(label, {})[slot] = value
+        zones[z["name"]] = rows
+    return d.get("last_update"), zones
+
+
+def load_uv():
+    d = get_json(DWD + "uvi.json")
+    return {c["city"]: c["forecast"] for c in d["content"]}
+
+
 def load_air():
     now = datetime.now(TZ)
     url = ("https://luftdaten.umweltbundesamt.de/api/air-data/v3/airquality/json"
@@ -119,7 +163,7 @@ thead th{border-top:0;font-weight:600}small{color:var(--muted);font-weight:400}t
 footer{color:var(--muted);font-size:.85rem}a{color:inherit}nav{margin-bottom:16px;font-size:.9rem}
 @media (max-width:480px){th,td{padding:6px 2px}.lvl{font-size:.75rem;padding:2px 6px;white-space:normal}}"""
 
-FOOTER = """<footer><p>Quellen: <a href="https://opendata.dwd.de/climate_environment/health/alerts/">DWD Pollenflug-Gefahrenindex</a>,
+FOOTER = """<footer><p>Quellen: <a href="https://opendata.dwd.de/climate_environment/health/alerts/">DWD Pollenflug-Gefahrenindex, Biowetter und UV-Gefahrenindex</a>,
 <a href="https://www.umweltbundesamt.de/daten/luft/luftdaten">Umweltbundesamt Luftdaten</a>.
 Keine medizinische Beratung. Diese Website verwendet selbst kein Besuchertracking und setzt keine Cookies. Beim Hosting können technisch erforderliche Verbindungsdaten verarbeitet werden.</p></footer>"""
 
@@ -132,20 +176,64 @@ def page(title, description, path, body):
             f'<body><main>{body}{FOOTER}</main></body></html>')
 
 
-def city_page(city, pol, pollen_updated, air, now):
+def bio_cell(values):
+    vals = [v for v in values if v]
+    if not vals:
+        return '<td class="na">keine Angabe</td>'
+    worst = max(vals, key=lambda v: bio_step(v) if bio_step(v) is not None else -1)
+    step = bio_step(worst)
+    return f'<td><span class="lvl p{step if step is not None else 0}">{html.escape(worst)}</span></td>'
+
+
+def uv_cell(value):
+    if not isinstance(value, (int, float)):
+        return '<td class="na">keine Angabe</td>'
+    text, step = next((t, s) for limit, t, s in UV_LEVELS if value <= limit)
+    return f'<td><span class="lvl p{step if value > 0 else 0}">{value:g} · {text}</span></td>'
+
+
+def bio_section(name, bio, head):
+    zone, rows, updated = bio
+    order = list(BIO_SUB.values()) + list(BIO_SHORT.values())
+    body = "".join(f'<tr><th scope="row">{html.escape(label)}</th>{bio_cell([r.get("today_afternoon")])}'
+                   f'{bio_cell([r.get("tomorrow_morning"), r.get("tomorrow_afternoon")])}'
+                   f'{bio_cell([r.get("dayafter_to_morning"), r.get("dayafter_to_afternoon")])}</tr>'
+                   for label in order if (r := rows.get(label)))
+    return (f'<section><h2>Biowetter</h2><table><thead><tr><th>Wettereinfluss auf</th>{head}</tr></thead><tbody>{body}</tbody></table>'
+            f'<p class="meta">Deutscher Wetterdienst, Biowetter-Vorhersage für die Region {html.escape(zone)}, Stand {html.escape(str(updated))}. '
+            f'Heute = Nachmittag; morgen und übermorgen = der ungünstigere Tagesteil. Das ist eine Einschätzung des Wetterdienstes, '
+            f'wie das Wetter wetterfühlige Menschen belasten kann. Wie stark solche Wettereinflüsse wirken, ist wissenschaftlich '
+            f'nicht eindeutig belegt. Keine medizinische Beratung.</p></section>')
+
+
+def uv_section(uv, head):
+    cells = "".join(uv_cell(uv.get(k)) for k in ("today", "tomorrow", "dayafter_to"))
+    return (f'<section><h2>UV-Index</h2><table><thead><tr><th></th>{head}</tr></thead><tbody><tr><th scope="row">UV-Index (Tageshöchstwert)</th>'
+            f'{cells}</tr></tbody></table><p class="meta">Deutscher Wetterdienst, UV-Gefahrenindex: höchste zu erwartende UV-Strahlung des Tages an diesem Ort. '
+            f'Ab UV-Index 3 wird Sonnenschutz empfohlen.</p></section>')
+
+
+def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None):
     name = city["name"]
     days = [now.date() + timedelta(days=i) for i in range(3)]
-    body = [f'<nav><a href="{BASE}/">Alle Städte</a></nav><h1>{"Pollenflug und Luftqualität" if pol else "Luftqualität"} in {html.escape(name)}</h1>',
+    head = "".join(f"<th>{['Heute', 'Morgen', 'Übermorgen'][i]}<br><small>{WD[d.weekday()]} {d:%d.%m.}</small></th>"
+                   for i, d in enumerate(days))
+    # only promise what the page really shows
+    topics = [t for t, on in (("Pollenflug", pol), ("Biowetter", bio)) if on]
+    topic = (", ".join(topics) + " und Luftqualität") if topics else "Luftqualität"
+    body = [f'<nav><a href="{BASE}/">Alle Städte</a></nav><h1>{topic} in {html.escape(name)}</h1>',
             f'<p class="sub">Amtliche Daten, automatisch aktualisiert. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>']
     if pol:
-        head = "".join(f"<th>{['Heute', 'Morgen', 'Übermorgen'][i]}<br><small>{WD[d.weekday()]} {d:%d.%m.}</small></th>"
-                       for i, d in enumerate(days))
         rows = "".join(f'<tr><th scope="row">{html.escape(n)}</th>{"".join(pollen_cell(v) for v in vals)}</tr>'
                        for n, vals in pol["rows"])
         body.append(f'<section><h2>Pollenflug-Vorhersage</h2><table><thead><tr><th>Pollen</th>{head}</tr></thead>'
                     f'<tbody>{rows}</tbody></table><p class="meta">Deutscher Wetterdienst, Region {html.escape(pol["region"])}. '
                     f'Vorhersage vom {html.escape(str(pollen_updated))}. Die Stufen beschreiben die Pollenmenge in der Luft, '
                     f'nicht wie stark jemand reagiert.</p></section>')
+    if bio:
+        body.append(bio_section(name, bio, head))
+    if uv:
+        body.append(uv_section(uv, head))
     if air:
         st, a = air[0][0]["name"], air[0][1]
         parts = "".join(f'<li><span>{html.escape(n)}</span><span>{v} µg/m³</span><span class="lvl a{i}">{air_class(i)}</span></li>'
@@ -165,12 +253,10 @@ def city_page(city, pol, pollen_updated, air, now):
                     f'<th>Luft</th><th>NO₂</th></tr></thead><tbody>{rows}</tbody></table>'
                     f'<p class="meta">Stickstoffdioxid (NO₂) kommt vor allem aus dem Straßenverkehr: an viel befahrenen Straßen ist er meist '
                     f'deutlich höher als in ruhigeren Lagen. Letzte gemeldete Stunde je Station.</p></section>')
-    if pol:
-        title = f"Pollenflug und Luftqualität heute in {name}"
-        desc = f"Pollenflug-Vorhersage (DWD) und aktuelle Luftqualität (Umweltbundesamt) für {name}, automatisch aktualisiert."
-    else:   # do not promise pollen where no region could be assigned
-        title = f"Luftqualität heute in {name}"
-        desc = f"Aktuelle Luftqualität in {name}: Messwerte des Umweltbundesamts, stündlich aktualisiert."
+    title = f"{topic} heute in {name}"
+    dwd = [t for t, on in (("Pollenflug-Vorhersage", pol), ("Biowetter", bio), ("UV-Index", uv)) if on]
+    desc = (f"{', '.join(dwd)} (DWD) und aktuelle Luftqualität (Umweltbundesamt) für {name}, automatisch aktualisiert." if dwd
+            else f"Aktuelle Luftqualität in {name}: Messwerte des Umweltbundesamts, stündlich aktualisiert.")
     return page(title, desc, f"/{city['slug']}/", "".join(body))
 
 
@@ -181,6 +267,16 @@ def main():
     regions = json.loads(regions_file.read_text(encoding="utf-8")) if regions_file.exists() else {}
     pollen_updated, pollen_parts = load_pollen()
     air = load_air()
+    try:   # extras: if the DWD file is down, build the pages without them rather than leave the whole site stale
+        bio_updated, bio_zones = load_bio()
+    except Exception as e:
+        print(f"warning: no Biowetter ({type(e).__name__})", file=sys.stderr)
+        bio_updated, bio_zones = None, {}
+    try:
+        uv_by_city = load_uv()
+    except Exception as e:
+        print(f"warning: no UV index ({type(e).__name__})", file=sys.stderr)
+        uv_by_city = {}
 
     names = {}
     for c in cities:
@@ -202,8 +298,14 @@ def main():
         st_air = [(s, air[s["id"]]) for s in c["stations"] if s["id"] in air]
         if not st_air:
             continue   # pollen alone is the same for a whole region: no near-duplicate pages
+        key = BIO_ZONE_BY_STATE.get(c["state"])
+        zone = next((z for z in bio_zones if key and key in z), None)
+        bio = (zone, bio_zones[zone], bio_updated) if zone else None
+        # UV only where DWD forecasts for exactly this place (no nearest-station guess)
+        uv = uv_by_city.get(c["name"]) if len(names[c["name"]]) == 1 else None
+        c["extras"] = (bool(bio), bool(uv))
         (OUT / c["slug"]).mkdir()
-        (OUT / c["slug"] / "index.html").write_text(city_page(c, pol, pollen_updated, st_air, now), encoding="utf-8")
+        (OUT / c["slug"] / "index.html").write_text(city_page(c, pol, pollen_updated, st_air, now, bio, uv), encoding="utf-8")
         built.append(c)
 
     by_state = {}
@@ -229,7 +331,9 @@ def main():
                                          + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
         (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     with_pollen = sum(1 for c in built if regions.get(f'{c["state"]}|{c["name"]}', {}).get("sure"))
-    print(f"ok: {len(built)} city pages ({with_pollen} with pollen), {len(air)} stations with current air data, pollen {pollen_updated}")
+    n_bio = sum(1 for c in built if c["extras"][0])
+    n_uv = sum(1 for c in built if c["extras"][1])
+    print(f"ok: {len(built)} city pages ({with_pollen} with pollen, {n_bio} with Biowetter, {n_uv} with UV), {len(air)} stations with current air data, pollen {pollen_updated}")
     return 0
 
 
