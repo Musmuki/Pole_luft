@@ -15,3 +15,13 @@ these forecasts can later be compared with other data. Region and zone boundarie
 and `data/dwd_Biowettergebiete.geojson` (DWD GeoServer).
 
 Source: Deutscher Wetterdienst (DWD), licensed CC BY 4.0. The files are unchanged copies.
+
+## Measured air quality (Umweltbundesamt)
+
+`uba/<year>/<date>.csv`: one row per station and day: `pm10`, `pm25` (official daily means), `no2_mean` (mean of the
+hourly values, written only with at least 18 hours, `no2_hours` = hours measured), `o3_max8h` (highest 8-hour running
+mean of the day, same rule, `o3_hours`), all µg/m³. `uba/stations.csv`: all stations with position, setting and type
+(Verkehr = busy road, Hintergrund = background, Industrie). Saved daily for the previous day; filled back to 2025-08-07.
+UBA values of the current year are preliminary and can be corrected later.
+
+Source: Umweltbundesamt, https://luftdaten.umweltbundesamt.de , Datenlizenz Deutschland – Namensnennung – Version 2.0.
