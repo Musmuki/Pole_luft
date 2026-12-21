@@ -313,6 +313,46 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None, gt=None):
     return page(title, desc, f"/{city['slug']}/", "".join(body))
 
 
+def pollen_overview(parts, updated, built, regions, now):
+    """Start page: today's DWD pollen level for every region (one row each), with links to a few cities in it."""
+    short = {"0": "", "0-1": "0–1", "1": "1", "1-2": "1–2", "2": "2", "2-3": "2–3", "3": "3"}
+    in_region = {}
+    for c in sorted(built, key=lambda c: -len(c["stations"])):   # more stations ~ bigger city first
+        r = regions.get(f'{c["state"]}|{c["name"]}')
+        if r and r.get("sure"):
+            in_region.setdefault((r["region_id"], r["partregion_id"]), []).append(c)
+    head = "".join(f"<th>{label}</th>" for _, label in POLLEN)
+    rows, flying = "", {}
+    for key in sorted(parts):
+        p = parts[key]
+        cells = ""
+        for label, vals in p["rows"]:
+            v = vals[0]
+            if v in POLLEN_LEVELS and POLLEN_LEVELS[v][1] > 0:
+                flying[label] = flying.get(label, 0) + 1
+                cells += f'<td><span class="lvl p{POLLEN_LEVELS[v][1]}" title="{POLLEN_LEVELS[v][0]}">{short[v]}</span></td>'
+            else:
+                cells += '<td>·</td>' if v in POLLEN_LEVELS else '<td class="na">?</td>'
+        links = ", ".join(f'<a href="{BASE}/{c["slug"]}/">{html.escape(c["name"])}</a>' for c in in_region.get(key, [])[:3])
+        region = p["region"]
+        a, _, b = region.partition(", ")
+        if b and a.split(" und ")[0] in b:   # "SH und HH, Geest,Schleswig-Holstein und Hamburg" -> part name only
+            region = re.sub(r",\s*", ", ", b)
+        rows += (f'<tr><th scope="row">{html.escape(region)}'
+                 + (f'<br><small>{links}</small>' if links else "") + f'</th>{cells}</tr>')
+    n = len(parts)
+    if flying:
+        lead = "Heute fliegen: " + ", ".join(f"{k} in {v} von {n} Regionen" for k, v in flying.items()) + "."
+    else:
+        lead = f"Heute ist in keiner der {n} Regionen Pollenflug vorhergesagt."
+    return (f'<section><h2>Pollenflug heute, {WD[now.weekday()]} {now:%d.%m.%Y}</h2><p>{lead}</p>'
+            f'<div style="overflow-x:auto"><table class="cal"><thead><tr><th>Region</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<p class="meta">Deutscher Wetterdienst, Pollenflug-Gefahrenindex, Vorhersage vom {html.escape(str(updated))}. '
+            f'Stufen: · keine, 0–1 keine bis gering, 1 gering, 1–2 gering bis mittel, 2 mittel, 2–3 mittel bis hoch, 3 hoch. '
+            f'Morgen und übermorgen stehen auf den Seiten der Orte. '
+            f'<a href="{BASE}/pollenflugkalender/">Pollenflugkalender: wann welche Pollen fliegen</a></p></section>')
+
+
 def main():
     now = datetime.now(TZ)
     cities = json.loads((ROOT / "data" / "cities.json").read_text(encoding="utf-8"))
@@ -375,13 +415,17 @@ def main():
     lists = "".join(f'<section><h2>{html.escape(s)}</h2><ul class="cities">'
                     + "".join(f'<li><a href="{BASE}/{c["slug"]}/">{html.escape(c["name"])}</a></li>' for c in sorted(cs, key=lambda c: c["name"]))
                     + "</ul></section>" for s, cs in sorted(by_state.items()))
-    index = (f'<h1>Pollenflug und Luftqualität heute</h1><p class="sub">Für {len(built)} Orte in Deutschland, aus den offenen Daten '
-             f'des Deutschen Wetterdienstes und des Umweltbundesamts. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>{lists}'
+    index = (f'<h1>Pollenflug heute in Deutschland</h1><p class="sub">Pollenflug-Vorhersage für alle Regionen und Luftqualität für '
+             f'{len(built)} Orte, aus den offenen Daten des Deutschen Wetterdienstes und des Umweltbundesamts. '
+             f'Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>{pollen_overview(pollen_parts, pollen_updated, built, regions, now)}'
+             f'<h2 style="margin-top:24px">Orte nach Bundesland</h2>{lists}'
              + '<section><h2>Hintergrund</h2><ul>'
              + "".join(f'<li><a href="{BASE}/{s}/">{html.escape(t)}</a></li>' for s, (t, _, _) in ARTICLES.items())
              + '</ul></section>')
-    (OUT / "index.html").write_text(page(SITE_NAME, "Pollenflug-Vorhersage und aktuelle Luftqualität für Orte in Deutschland, "
-                                         "amtliche Daten, automatisch aktualisiert.", "/", index), encoding="utf-8")
+    (OUT / "index.html").write_text(page(f"Pollenflug heute: Vorhersage für ganz Deutschland | {SITE_NAME}",
+                                         "Pollenflug heute, morgen und übermorgen für alle Regionen Deutschlands (Deutscher Wetterdienst), "
+                                         "dazu aktuelle Luftqualität für Ihren Ort. Amtliche Daten, automatisch aktualisiert.", "/", index),
+                                    encoding="utf-8")
     # Without 404.html Cloudflare Pages answers every unknown address with the start page and status 200 ("soft 404").
     (OUT / "404.html").write_text(page("Seite nicht gefunden", "Diese Seite gibt es nicht.", "/404.html",
                                        f'<h1>Seite nicht gefunden</h1><p class="sub">Diese Adresse gibt es auf Pollen &amp; Luft heute nicht '
