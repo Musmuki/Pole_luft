@@ -1,0 +1,39 @@
+name: Archive DWD health forecasts
+
+# Once a day, save the four public DWD health forecast files (pollen, Biowetter, thermal index, UV) into
+# archive/dwd/. DWD keeps no public history, so this builds one. Public data only, no location involved.
+# The commit message contains [skip ci] on purpose: an archive commit must not start a Cloudflare build
+# (the site does not use the archive yet; the regular refresh job keeps the site current).
+
+on:
+  schedule:
+    - cron: "20 10 * * *"   # after the DWD pollen update (about 11:00 German time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloudflare-refresh   # same group as the refresh job: never push at the same moment
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Save today's files
+        run: python3 tools/archive_dwd.py
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/dwd
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "archive: DWD health forecasts $(date -u +%F) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1
