@@ -1,0 +1,3187 @@
+{
+ "BB|Amt Belzig, Gemeinde Lütte": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 59.4
+ },
+ "BB|Bad Belzig": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 59.2
+ },
+ "BB|Bad Muskau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 3.1
+ },
+ "BB|Beerenbusch": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 3.5
+ },
+ "BB|Bernau": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 63.7
+ },
+ "BB|Boxberg/Oberlausitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 15.4
+ },
+ "BB|Brandenburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 83.6
+ },
+ "BB|Buckow": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 77.4
+ },
+ "BB|Cottbus": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 23.7
+ },
+ "BB|Cumlosen": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 2.7
+ },
+ "BB|Eisenhüttenstadt": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 60.8
+ },
+ "BB|Elsterwerda": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 5.3
+ },
+ "BB|Falkensee": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 65.6
+ },
+ "BB|Forst (Lausitz)": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 20.9
+ },
+ "BB|Frankfurt (Oder)": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 82.6
+ },
+ "BB|Heinersbrück": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 26.4
+ },
+ "BB|Hohenwutzen": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 46.7
+ },
+ "BB|Joachimsthal": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 37.3
+ },
+ "BB|Kienhorst": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 34.1
+ },
+ "BB|Kleinmachnow": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 81.6
+ },
+ "BB|Luckenwalde": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 48.0
+ },
+ "BB|Mahlow": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 80.6
+ },
+ "BB|Natteheide": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 17.0
+ },
+ "BB|Nauen": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 61.6
+ },
+ "BB|Neu Zauche": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 39.5
+ },
+ "BB|Neuruppin": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 27.9
+ },
+ "BB|Neusorgefeld": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 36.1
+ },
+ "BB|Oranienburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 48.3
+ },
+ "BB|Potsdam": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 80.4
+ },
+ "BB|Potsdam-Babelsberg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 79.6
+ },
+ "BB|Rüdersdorf bei Berlin": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 87.0
+ },
+ "BB|Schenkendöbern-Atterwasch": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 37.4
+ },
+ "BB|Schipkau": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 9.6
+ },
+ "BB|Schwarzheide": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 10.6
+ },
+ "BB|Schwedt/Oder": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 21.5
+ },
+ "BB|Siedichum, Dammendorf": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 65.0
+ },
+ "BB|Spremberg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 2.7
+ },
+ "BB|Weizgrund": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 59.3
+ },
+ "BB|Wildau": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 83.8
+ },
+ "BB|Wittenberge": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 11.8
+ },
+ "BB|Zehdenick": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 27.1
+ },
+ "BE|Berlin": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 77.9
+ },
+ "BW|Aalen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 20.4
+ },
+ "BW|Altensteig": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 7.4
+ },
+ "BW|Bad Wurzach/Willis": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 14.3
+ },
+ "BW|Baden-Baden": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 21.4
+ },
+ "BW|Badenweiler": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 87.8
+ },
+ "BW|Bernhausen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 26.6
+ },
+ "BW|Biberach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 23.4
+ },
+ "BW|Brunnenholzried": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 27.4
+ },
+ "BW|Eggenstein": {
+  "zone": "Baden",
+  "sure": false,
+  "border_km": 4.2
+ },
+ "BW|Erpfingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 30.9
+ },
+ "BW|Esslingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 38.4
+ },
+ "BW|Freiburg": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 68.5
+ },
+ "BW|Friedrichshafen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 12.1
+ },
+ "BW|Fronhofen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 25.7
+ },
+ "BW|Gaildorf": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 42.1
+ },
+ "BW|Großrinderfeld": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 16.3
+ },
+ "BW|Grubenhau": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 6.8
+ },
+ "BW|Gärtringen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 5.8
+ },
+ "BW|Hartheim": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 87.8
+ },
+ "BW|Heidelberg": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 5.8
+ },
+ "BW|Heilbronn": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 13.1
+ },
+ "BW|Isny": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 2.0
+ },
+ "BW|Isny/Rohrdorf": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 3.8
+ },
+ "BW|Jettingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 0.6
+ },
+ "BW|Karlsruhe": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 5.3
+ },
+ "BW|Kehl": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 50.2
+ },
+ "BW|Konstanz": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 7.2
+ },
+ "BW|Leimen": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 8.5
+ },
+ "BW|Ludwigsburg": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 18.4
+ },
+ "BW|Löffingen": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 40.5
+ },
+ "BW|Mannheim": {
+  "zone": "Baden",
+  "sure": false,
+  "border_km": 3.3
+ },
+ "BW|Mudau": {
+  "zone": "Baden",
+  "sure": false,
+  "border_km": 3.6
+ },
+ "BW|Möhringen": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 16.0
+ },
+ "BW|Mühlacker": {
+  "zone": "Baden",
+  "sure": false,
+  "border_km": 4.4
+ },
+ "BW|Münstertal": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 82.2
+ },
+ "BW|Neckarwestheim": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 23.2
+ },
+ "BW|Neuenburg": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 94.9
+ },
+ "BW|Ochsenhausen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 10.0
+ },
+ "BW|Ochsenhausen-Steinhausen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 10.5
+ },
+ "BW|Pforzheim": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 14.1
+ },
+ "BW|Reutlingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 28.4
+ },
+ "BW|Rotenfels": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 20.6
+ },
+ "BW|Schnittlingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 26.1
+ },
+ "BW|Schramberg": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 20.2
+ },
+ "BW|Schwäbisch Hall": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 31.9
+ },
+ "BW|Schönbruch": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 18.4
+ },
+ "BW|Stegen": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 58.7
+ },
+ "BW|Stuttgart": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 21.3
+ },
+ "BW|Tauberbischofsheim": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 7.8
+ },
+ "BW|Tübingen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 18.1
+ },
+ "BW|Ulm": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 1.0
+ },
+ "BW|Villingen-Schwenningen": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 23.8
+ },
+ "BW|Weil am Rhein": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 104.4
+ },
+ "BW|Welzheim": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 46.8
+ },
+ "BW|Wiesloch": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 13.5
+ },
+ "BY|Aiterhofen": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 47.5
+ },
+ "BY|Altdorf": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 8.0
+ },
+ "BY|Altötting": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 10.2
+ },
+ "BY|Andechs, Gde.teil Rothenfeld": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 77.5
+ },
+ "BY|Ansbach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 29.7
+ },
+ "BY|Anzing": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 33.0
+ },
+ "BY|Arzberg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 15.0
+ },
+ "BY|Aschaffenburg": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 5.1
+ },
+ "BY|Aschheim": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 33.8
+ },
+ "BY|Augsburg": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 46.3
+ },
+ "BY|Bad Brückenau": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 5.9
+ },
+ "BY|Bad Hindelang, Gde.teil Oberjoch": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 27.1
+ },
+ "BY|Bad Hindelang, Gde.teil Unterjoch": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 27.5
+ },
+ "BY|Bad Reichenhall,Kirchholzstraße": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 52.5
+ },
+ "BY|Bamberg": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 35.9
+ },
+ "BY|Bayreuth": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 15.9
+ },
+ "BY|Berchtesgaden": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 69.8
+ },
+ "BY|Bidingen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 43.8
+ },
+ "BY|Bischbrunn": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 20.0
+ },
+ "BY|Burgbernheim": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 48.3
+ },
+ "BY|Burghausen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 7.8
+ },
+ "BY|Dinkelsbühl": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 9.7
+ },
+ "BY|Ebersberg": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 32.5
+ },
+ "BY|Ebrach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 40.2
+ },
+ "BY|Eining": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": false,
+  "border_km": 3.3
+ },
+ "BY|Erlangen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 37.0
+ },
+ "BY|Flossenbürg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 39.5
+ },
+ "BY|Freising": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 22.0
+ },
+ "BY|Fürth": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 23.7
+ },
+ "BY|Garmisch-Partenkirchen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 73.2
+ },
+ "BY|Goldkronach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 1.6
+ },
+ "BY|Grassau": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 58.7
+ },
+ "BY|Hemau": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 16.4
+ },
+ "BY|Hof": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 6.7
+ },
+ "BY|Hohenpeissenberg": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 65.8
+ },
+ "BY|Höglwald": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 58.6
+ },
+ "BY|Ingolstadt": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 16.2
+ },
+ "BY|Kempten (Allgäu)": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 12.8
+ },
+ "BY|Kleinwallstadt": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 6.7
+ },
+ "BY|Kreuth": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 78.7
+ },
+ "BY|Kulmbach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 14.5
+ },
+ "BY|Landshut": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 11.9
+ },
+ "BY|Lautrach": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": false,
+  "border_km": 1.0
+ },
+ "BY|Lenggries": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 96.6
+ },
+ "BY|Lindau (Bodensee)": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": false,
+  "border_km": 4.9
+ },
+ "BY|Mehring": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 10.1
+ },
+ "BY|Mitterfels": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 66.1
+ },
+ "BY|Möhrendorf": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 38.0
+ },
+ "BY|München": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 45.1
+ },
+ "BY|München, Stadtteil Johanneskirchen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 38.6
+ },
+ "BY|Naila": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 8.0
+ },
+ "BY|Neu-Ulm": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": false,
+  "border_km": 0.4
+ },
+ "BY|Neustadt a.d. Aisch": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 50.7
+ },
+ "BY|Neustadt a.d. Donau, Gde.teil Eining": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": false,
+  "border_km": 3.4
+ },
+ "BY|Nürnberg": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 19.1
+ },
+ "BY|Nürnberg, Stadtteil Muggenhof": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 21.1
+ },
+ "BY|Oberaudorf": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 74.4
+ },
+ "BY|Oberschleißheim": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 39.6
+ },
+ "BY|Oettingen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": false,
+  "border_km": 4.4
+ },
+ "BY|Passau": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 54.4
+ },
+ "BY|Regen": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 74.4
+ },
+ "BY|Regensburg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 28.9
+ },
+ "BY|Riedenburg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": false,
+  "border_km": 2.0
+ },
+ "BY|Rothenbuch": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 11.7
+ },
+ "BY|Rothenkirchen": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": false,
+  "border_km": 4.7
+ },
+ "BY|Saal a.d. Donau": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 15.3
+ },
+ "BY|Sankt Oswald-Riedlhütte": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 81.3
+ },
+ "BY|Schmiechen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 54.0
+ },
+ "BY|Schwabach": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 11.8
+ },
+ "BY|Schwandorf": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 42.1
+ },
+ "BY|Schweinfurt": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 33.4
+ },
+ "BY|Sonthofen": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 22.7
+ },
+ "BY|St Oswald": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 84.0
+ },
+ "BY|Sulzbach-Rosenberg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 13.9
+ },
+ "BY|Tiefenbach, Gde.teil Altenschneeberg": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 67.5
+ },
+ "BY|Trostberg": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 35.4
+ },
+ "BY|Vohburg a.d. Donau": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": false,
+  "border_km": 3.0
+ },
+ "BY|Waldstein": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 20.8
+ },
+ "BY|Wallerfing": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 38.7
+ },
+ "BY|Weiden i.d.OPf.": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 28.7
+ },
+ "BY|Würzburg": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 33.6
+ },
+ "BY|Zell": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 5.5
+ },
+ "BY|gemeindefreier Staatsforst": {
+  "zone": "Württemberg, Franken ohne östl. Oberfranken",
+  "sure": true,
+  "border_km": 20.0
+ },
+ "HB|Bremen": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 5.2
+ },
+ "HB|Bremerhaven": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 55.1
+ },
+ "HE|Alsfeld": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 43.8
+ },
+ "HE|Bebra": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 11.0
+ },
+ "HE|Bensheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 7.2
+ },
+ "HE|Breitenbach am Herzberg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 32.6
+ },
+ "HE|Darmstadt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 26.9
+ },
+ "HE|Edertal-Hemfurth": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 19.3
+ },
+ "HE|Feldatal": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 48.1
+ },
+ "HE|Frankfurt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 21.9
+ },
+ "HE|Frankfurt am Main": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 23.3
+ },
+ "HE|Frankfurt- Mitte": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 22.0
+ },
+ "HE|Frankfurt/M": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 24.3
+ },
+ "HE|Frankfurt/Main": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 21.4
+ },
+ "HE|Freifläche im Wald": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 38.6
+ },
+ "HE|Fulda": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 14.5
+ },
+ "HE|Fürth": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 11.1
+ },
+ "HE|Fürth/Odenwald": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 9.6
+ },
+ "HE|Gießen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 37.6
+ },
+ "HE|Glashütten": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 41.9
+ },
+ "HE|Großkrotzenburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 2.9
+ },
+ "HE|Hainburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 3.6
+ },
+ "HE|Hanau": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 5.2
+ },
+ "HE|Heppenheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 2.6
+ },
+ "HE|Hessisches Ried": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 10.2
+ },
+ "HE|Homberg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 42.8
+ },
+ "HE|Hünfeld": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 3.0
+ },
+ "HE|Jossgrund": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 4.2
+ },
+ "HE|Kassel": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 4.7
+ },
+ "HE|Kellerwald": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 19.1
+ },
+ "HE|Krofdorf": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 28.1
+ },
+ "HE|Limburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 33.4
+ },
+ "HE|Linden": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 42.3
+ },
+ "HE|Marburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 25.2
+ },
+ "HE|Michelstadt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 6.3
+ },
+ "HE|Mücke": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 48.6
+ },
+ "HE|Mühltal": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 19.1
+ },
+ "HE|Offenbach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 14.9
+ },
+ "HE|Raunheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 37.8
+ },
+ "HE|Riedstadt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 24.4
+ },
+ "HE|Rüsselsheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 40.0
+ },
+ "HE|Schlangenbad-Wambach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 62.4
+ },
+ "HE|Stadtallendorf": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 38.0
+ },
+ "HE|Ulrichstein": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 47.4
+ },
+ "HE|Wasserkuppe": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 6.0
+ },
+ "HE|Weiterstadt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 31.9
+ },
+ "HE|Wetzlar": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 28.7
+ },
+ "HE|Wiesbaden": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 51.0
+ },
+ "HE|Witzenhausen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 1.7
+ },
+ "HE|Witzenhausen/Wald": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 1.7
+ },
+ "HE|Zierenberg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 10.5
+ },
+ "HH|Hamburg": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 31.9
+ },
+ "MV|Altenhagen": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 33.1
+ },
+ "MV|Anklam": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 33.2
+ },
+ "MV|Garz": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 89.5
+ },
+ "MV|Groß Lüsewitz": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 75.5
+ },
+ "MV|Göhlen": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 16.0
+ },
+ "MV|Gülzow": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 49.4
+ },
+ "MV|Güstrow": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 47.7
+ },
+ "MV|Jarmen": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 48.9
+ },
+ "MV|Lelkendorf": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 63.4
+ },
+ "MV|Mewegen": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 9.8
+ },
+ "MV|Minzow, OT Woldzegarten": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 11.3
+ },
+ "MV|Neubrandenburg": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 25.6
+ },
+ "MV|Pasewalk": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 6.6
+ },
+ "MV|Reinkenhagen": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 80.8
+ },
+ "MV|Rostock": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 64.1
+ },
+ "MV|Rostock - Warnemünde": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 56.9
+ },
+ "MV|Rostock-Stuthof": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 62.1
+ },
+ "MV|Rostock-Warnemünde": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 56.1
+ },
+ "MV|Rothemühl": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 11.6
+ },
+ "MV|Sandhof": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 33.6
+ },
+ "MV|Sarnow": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 23.9
+ },
+ "MV|Schwerin": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 31.5
+ },
+ "MV|Stralsund": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 96.0
+ },
+ "MV|Torgelow / Rothemuehl": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 13.0
+ },
+ "MV|Wismar": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 33.4
+ },
+ "MV|Zarrentin": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": false,
+  "border_km": 3.3
+ },
+ "NI|Achim": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 6.7
+ },
+ "NI|Ankum": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 48.1
+ },
+ "NI|Augustendorf": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 17.7
+ },
+ "NI|Bad Bentheim": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 87.4
+ },
+ "NI|Bad Lauterberg": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 2.4
+ },
+ "NI|Baltrum": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 62.2
+ },
+ "NI|Barnstorf": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 6.6
+ },
+ "NI|Berge": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 43.0
+ },
+ "NI|Bersenbrück": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 39.9
+ },
+ "NI|Binnen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 13.8
+ },
+ "NI|Braunlage": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 0.3
+ },
+ "NI|Braunschweig": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 25.9
+ },
+ "NI|Brockel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": false,
+  "border_km": 4.7
+ },
+ "NI|Bösel": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 8.7
+ },
+ "NI|Bühren": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 1.4
+ },
+ "NI|Cuxhaven": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 75.6
+ },
+ "NI|Diekholzen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 39.6
+ },
+ "NI|Dinklage": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 21.8
+ },
+ "NI|Drangstedt": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 57.5
+ },
+ "NI|Duderstadt": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 2.7
+ },
+ "NI|Edewecht": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 7.9
+ },
+ "NI|Ehrhorn": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 0.3
+ },
+ "NI|Emden": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 27.2
+ },
+ "NI|Friedeburg": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 28.5
+ },
+ "NI|Friesoythe": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 15.5
+ },
+ "NI|Gleichen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 5.2
+ },
+ "NI|Gorleben": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 0.5
+ },
+ "NI|Goslar": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 8.9
+ },
+ "NI|Gristede": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 14.5
+ },
+ "NI|Göttingen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 12.4
+ },
+ "NI|Hagen am Teutoburger Wald": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 64.2
+ },
+ "NI|Hameln": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 12.4
+ },
+ "NI|Handeloh": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": false,
+  "border_km": 3.5
+ },
+ "NI|Hannover": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 31.1
+ },
+ "NI|Heinbockel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 38.6
+ },
+ "NI|Hesedorf": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 31.9
+ },
+ "NI|Hildesheim": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 45.0
+ },
+ "NI|Holste": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 27.0
+ },
+ "NI|Hornburg": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 1.4
+ },
+ "NI|Hude (Oldenburg)": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 13.7
+ },
+ "NI|Jork": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 33.7
+ },
+ "NI|Jühnde": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 4.7
+ },
+ "NI|Kalefeld": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 29.0
+ },
+ "NI|Kirchdorf": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 28.1
+ },
+ "NI|Königslutter (Elm)": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 15.8
+ },
+ "NI|Lange Bramke": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 11.0
+ },
+ "NI|Lehre": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 19.7
+ },
+ "NI|Lingen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 61.3
+ },
+ "NI|Lingen (Ems)": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 62.4
+ },
+ "NI|Luess": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 33.1
+ },
+ "NI|Lüchow": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 5.7
+ },
+ "NI|Lüchow (Wendland)": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 11.3
+ },
+ "NI|Lüder": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 7.1
+ },
+ "NI|Lüneburg": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 12.0
+ },
+ "NI|Melle": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 42.2
+ },
+ "NI|Merxhausen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 9.1
+ },
+ "NI|Molbergen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 17.6
+ },
+ "NI|Nordenham": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 54.0
+ },
+ "NI|Norderney": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 64.9
+ },
+ "NI|Northeim": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 25.2
+ },
+ "NI|Oldenburg": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 14.2
+ },
+ "NI|Osnabrück": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 62.5
+ },
+ "NI|Osterholz-Scharmbeck": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 13.8
+ },
+ "NI|Ovelgönne": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 37.8
+ },
+ "NI|Riefensbeek (Harz)": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 9.2
+ },
+ "NI|Rinteln": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 2.1
+ },
+ "NI|Rodewald": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": false,
+  "border_km": 0.2
+ },
+ "NI|Rosche": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 16.8
+ },
+ "NI|Rosengarten": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 19.3
+ },
+ "NI|Salzgitter": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 18.5
+ },
+ "NI|Scharnebeck": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 7.7
+ },
+ "NI|Schladen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 2.9
+ },
+ "NI|Schneverdingen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 8.3
+ },
+ "NI|Schwaförden": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 20.7
+ },
+ "NI|Seesen-Hohestein (Harz)": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 24.3
+ },
+ "NI|Solling": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 9.7
+ },
+ "NI|Soltau": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 10.5
+ },
+ "NI|Stadthagen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 9.1
+ },
+ "NI|Steinfeld": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 25.2
+ },
+ "NI|Stoetze": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 19.2
+ },
+ "NI|Unterlüß": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 30.2
+ },
+ "NI|Uplengen": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 19.0
+ },
+ "NI|Uslar, OT Schönhagen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 7.1
+ },
+ "NI|Walsrode": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 10.9
+ },
+ "NI|Wedemark": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 16.5
+ },
+ "NI|Wilhelmshaven": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 50.0
+ },
+ "NI|Wilsum": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 71.4
+ },
+ "NI|Wingst": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 62.7
+ },
+ "NI|Wittingen": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 6.2
+ },
+ "NI|Wolfsburg": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": true,
+  "border_km": 8.3
+ },
+ "NW|Aachen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 47.7
+ },
+ "NW|Altenbeeken": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 21.2
+ },
+ "NW|Bielefeld": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 34.9
+ },
+ "NW|Bochum": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 73.6
+ },
+ "NW|Bonn": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 12.5
+ },
+ "NW|Borken": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 119.6
+ },
+ "NW|Bottrop": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 85.1
+ },
+ "NW|Castrop-Rauxel": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 78.0
+ },
+ "NW|Datteln": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 83.6
+ },
+ "NW|Dinslaken": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 99.1
+ },
+ "NW|Dortmund": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 67.9
+ },
+ "NW|Duisburg": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 91.3
+ },
+ "NW|Duisburg-Ehingen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 85.8
+ },
+ "NW|Düren": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 40.3
+ },
+ "NW|Düsseldorf": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 68.8
+ },
+ "NW|Emmerich": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 151.2
+ },
+ "NW|Erndtebrück": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 15.8
+ },
+ "NW|Erntebrück": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 15.9
+ },
+ "NW|Eschweiler": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 48.9
+ },
+ "NW|Essen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 77.5
+ },
+ "NW|Gelsenkirchen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 82.6
+ },
+ "NW|Gladbeck": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 88.3
+ },
+ "NW|Grevenbroich": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 61.3
+ },
+ "NW|Hagen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 51.5
+ },
+ "NW|Halle": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 45.2
+ },
+ "NW|Haltern": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 90.4
+ },
+ "NW|Hattingen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 65.0
+ },
+ "NW|Herne": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 79.9
+ },
+ "NW|Hürth": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 32.4
+ },
+ "NW|Jackerath": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 62.2
+ },
+ "NW|Jüchen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 67.6
+ },
+ "NW|Kleve": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 140.8
+ },
+ "NW|Kranenburg": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 144.9
+ },
+ "NW|Krefeld": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 85.6
+ },
+ "NW|Köln": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 36.2
+ },
+ "NW|Lammersdorf": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 31.8
+ },
+ "NW|Langenfeld": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 52.6
+ },
+ "NW|Leverkusen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 42.9
+ },
+ "NW|Lüdenscheid": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 33.2
+ },
+ "NW|Lünen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 75.2
+ },
+ "NW|Marl": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 95.6
+ },
+ "NW|Mettmann": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 64.3
+ },
+ "NW|Mönchengladbach": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 76.8
+ },
+ "NW|Mülheim": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 83.1
+ },
+ "NW|Münster": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 96.8
+ },
+ "NW|Netphen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 7.7
+ },
+ "NW|Nettetal": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 99.0
+ },
+ "NW|Neuss": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 70.5
+ },
+ "NW|Niederzier": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 48.2
+ },
+ "NW|Oberhausen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 86.6
+ },
+ "NW|Overath": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 24.5
+ },
+ "NW|Paderborn": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 27.7
+ },
+ "NW|Ratingen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 75.3
+ },
+ "NW|Recklinghausen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 84.3
+ },
+ "NW|Remscheid": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 48.2
+ },
+ "NW|Roetgen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 33.8
+ },
+ "NW|Schwerte": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 58.0
+ },
+ "NW|Siegen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": false,
+  "border_km": 5.0
+ },
+ "NW|Simmerath": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 30.6
+ },
+ "NW|Soest": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 41.7
+ },
+ "NW|Solingen": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 56.0
+ },
+ "NW|Stolberg": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 43.3
+ },
+ "NW|Unna": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 66.8
+ },
+ "NW|Warstein": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 21.4
+ },
+ "NW|Wesel": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 112.0
+ },
+ "NW|Wipperfürth": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 34.2
+ },
+ "NW|Witten": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 63.2
+ },
+ "NW|Wuppertal": {
+  "zone": "Südwestliches Niedersachsen, Nordrhein-Westfalen",
+  "sure": true,
+  "border_km": 53.0
+ },
+ "RP|Adenau": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 14.0
+ },
+ "RP|Bad Ems": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 42.5
+ },
+ "RP|Bad Kreuznach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 49.1
+ },
+ "RP|Braubach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 46.1
+ },
+ "RP|Buchholz": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 0.6
+ },
+ "RP|Dunzweiler": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 82.1
+ },
+ "RP|Frankenthal": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 4.8
+ },
+ "RP|Gondenbrett": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 6.5
+ },
+ "RP|Hagenbach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 8.6
+ },
+ "RP|Herdorf": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 0.1
+ },
+ "RP|Hermeskeil": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 74.4
+ },
+ "RP|Hortenkopf/Weissenberg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 41.0
+ },
+ "RP|Johanniskreuz": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 55.1
+ },
+ "RP|Kaiserslautern": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 48.4
+ },
+ "RP|Kirchheimbolanden": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 36.7
+ },
+ "RP|Koblenz": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 36.2
+ },
+ "RP|Koblenz-Metternich": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 34.1
+ },
+ "RP|Koblenz-Rübenach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 32.4
+ },
+ "RP|Leisel": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 74.2
+ },
+ "RP|Ludwigshafen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 0.8
+ },
+ "RP|Mainz": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 47.3
+ },
+ "RP|Mayen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 27.7
+ },
+ "RP|Merzalben": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 42.0
+ },
+ "RP|Montabaur": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 39.7
+ },
+ "RP|Neuhaeusel": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 37.7
+ },
+ "RP|Neuhäusel": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 36.1
+ },
+ "RP|Neuwied": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 25.2
+ },
+ "RP|Pirmasens": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 49.7
+ },
+ "RP|Schaidt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 8.6
+ },
+ "RP|Siesbach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 74.2
+ },
+ "RP|Speyer": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 2.9
+ },
+ "RP|Trier": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 64.5
+ },
+ "RP|Wascheid": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 6.5
+ },
+ "RP|Worms": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 6.6
+ },
+ "RP|Wörth": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": false,
+  "border_km": 4.0
+ },
+ "SH|Altendeich": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 50.3
+ },
+ "SH|Barsbüttel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 24.2
+ },
+ "SH|Bokhorst": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 91.1
+ },
+ "SH|Bornhöved": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 42.4
+ },
+ "SH|Brunsbüttel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 80.3
+ },
+ "SH|Eggebek": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 122.4
+ },
+ "SH|Eutin": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 26.7
+ },
+ "SH|Fehmarn": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 41.5
+ },
+ "SH|Flensburg": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 131.0
+ },
+ "SH|Haale": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 84.3
+ },
+ "SH|Hahnheide": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 23.8
+ },
+ "SH|Hennstedt": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 113.2
+ },
+ "SH|Itzehoe": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 78.6
+ },
+ "SH|Kiel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 63.7
+ },
+ "SH|Lauenburg": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": false,
+  "border_km": 1.4
+ },
+ "SH|Lindhof": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 82.5
+ },
+ "SH|Lübeck": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": false,
+  "border_km": 3.6
+ },
+ "SH|Norderstedt": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 41.5
+ },
+ "SH|Rantzau": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 59.2
+ },
+ "SH|Reußenköge": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 146.2
+ },
+ "SH|Ruhwinkel": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 42.3
+ },
+ "SH|Satrup": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 117.9
+ },
+ "SH|Schuby": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 113.5
+ },
+ "SH|St. Peter Ording": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 131.8
+ },
+ "SH|Süderlügum": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 159.5
+ },
+ "SH|Wallnau": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 51.8
+ },
+ "SL|Altheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 69.7
+ },
+ "SL|Bildstock": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 87.8
+ },
+ "SL|Dillingen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 108.2
+ },
+ "SL|Eft-Hellendorf": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 93.0
+ },
+ "SL|Fischbach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 93.1
+ },
+ "SL|Jägersburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 77.0
+ },
+ "SL|Mettlach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 89.8
+ },
+ "SL|Ormesheim": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 76.7
+ },
+ "SL|Ottweiler": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 89.4
+ },
+ "SL|Rehlingen-Siersburg": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 100.6
+ },
+ "SL|Saarbrücken": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 87.9
+ },
+ "SL|Saarlouis": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 108.2
+ },
+ "SL|Von der Heydt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 94.0
+ },
+ "SL|Völklingen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 97.2
+ },
+ "SL|Warndt": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 102.4
+ },
+ "SN|Altenberg, GT Hirschsprung": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 62.9
+ },
+ "SN|Annaberg-Buchholz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 68.2
+ },
+ "SN|Aue-Bad Schlema": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 51.4
+ },
+ "SN|Bad Gottleuba-Berggießhübel": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 59.0
+ },
+ "SN|Bad Muskau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 3.1
+ },
+ "SN|Bad Schandau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 51.1
+ },
+ "SN|Bautzen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 37.1
+ },
+ "SN|Bischofswerda": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 29.6
+ },
+ "SN|Borna": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 49.6
+ },
+ "SN|Carlsfeld": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 37.1
+ },
+ "SN|Chemnitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 64.7
+ },
+ "SN|Colditz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 41.1
+ },
+ "SN|Dresden": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 32.7
+ },
+ "SN|Eibenstock": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 37.3
+ },
+ "SN|Freiberg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 52.0
+ },
+ "SN|Freital": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 39.6
+ },
+ "SN|Gelenau/Erzgeb.": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 71.6
+ },
+ "SN|Grimma, OT Keiselwitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 36.1
+ },
+ "SN|Großschönau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 74.6
+ },
+ "SN|Gröditz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 0.9
+ },
+ "SN|Görlitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 47.8
+ },
+ "SN|Heidenau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 42.5
+ },
+ "SN|Hochkirch, OT Wuischke": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 45.3
+ },
+ "SN|Kamenz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 12.5
+ },
+ "SN|Kirnitzschtal, OT Ottendorf": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 54.5
+ },
+ "SN|Klingenthal": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 24.9
+ },
+ "SN|Laußnitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 13.5
+ },
+ "SN|Leipzig": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.0
+ },
+ "SN|Liebschützberg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 7.6
+ },
+ "SN|Löbau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 49.9
+ },
+ "SN|Marienberg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 82.6
+ },
+ "SN|Melpitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 12.7
+ },
+ "SN|Mittelndorf": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 50.2
+ },
+ "SN|Muldenhammer, OT Morgenröthe-Rautenkranz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 31.7
+ },
+ "SN|Netzschkau OT Brockau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 28.3
+ },
+ "SN|Neuhausen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 78.8
+ },
+ "SN|Neuhausen/Erzgebirge": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 74.8
+ },
+ "SN|Oberwiesenthal": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 59.2
+ },
+ "SN|Olbernhau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 82.7
+ },
+ "SN|Oschatz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 14.0
+ },
+ "SN|Ostritz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 61.9
+ },
+ "SN|Oybin": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 80.5
+ },
+ "SN|Pirna": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 45.7
+ },
+ "SN|Plauen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 15.4
+ },
+ "SN|Pockau-Lengefeld": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 71.7
+ },
+ "SN|Radebeul": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 27.1
+ },
+ "SN|Riesa": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 9.1
+ },
+ "SN|Rosenthal-Bielatal, OT Rosenthal": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 60.2
+ },
+ "SN|Rossau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 43.5
+ },
+ "SN|Rötha": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 40.3
+ },
+ "SN|Schkeuditz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 15.5
+ },
+ "SN|Sehmatal": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 63.5
+ },
+ "SN|Sproitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 29.9
+ },
+ "SN|Zinnwald": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 69.6
+ },
+ "SN|Zittau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 72.8
+ },
+ "SN|Zwickau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 50.8
+ },
+ "ST|Aschersleben": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 4.1
+ },
+ "ST|Bad Schmiedeberg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 7.5
+ },
+ "ST|Bernburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 14.6
+ },
+ "ST|Braunsbedra-Großkayna": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 32.2
+ },
+ "ST|Burg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 58.0
+ },
+ "ST|Dornbock (Bobbe)": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 18.0
+ },
+ "ST|Elbingerode (Harz)": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 12.8
+ },
+ "ST|Friedrichsbrunn": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 4.3
+ },
+ "ST|Greppin": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 7.5
+ },
+ "ST|Halberstadt": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 18.8
+ },
+ "ST|Haldensleben": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 23.4
+ },
+ "ST|Halle": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 11.4
+ },
+ "ST|Halle (Saale)": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 12.7
+ },
+ "ST|Halle/Saale": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 10.8
+ },
+ "ST|Hanum": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 1.0
+ },
+ "ST|Klötze": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 13.5
+ },
+ "ST|Leuna": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.4
+ },
+ "ST|Lutherstadt Wittenberg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 24.2
+ },
+ "ST|Magdeburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 38.9
+ },
+ "ST|Mansfeld": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 8.2
+ },
+ "ST|Merseburg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 23.0
+ },
+ "ST|Mücheln": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 15.4
+ },
+ "ST|Nedlitz": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 49.0
+ },
+ "ST|Oschersleben": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 15.4
+ },
+ "ST|Oschersleben (Bode)": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 17.4
+ },
+ "ST|Osterburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 24.3
+ },
+ "ST|Osternienburg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 11.2
+ },
+ "ST|Roßla": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 12.4
+ },
+ "ST|Roßlau": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 30.0
+ },
+ "ST|Saaleschleuse": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 39.3
+ },
+ "ST|Schierke": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 2.4
+ },
+ "ST|Schkopau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 20.9
+ },
+ "ST|Sommersdorf": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 2.6
+ },
+ "ST|Stendal": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 43.5
+ },
+ "ST|Südharz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 4.0
+ },
+ "ST|Teuchern": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 47.2
+ },
+ "ST|Weißenfels": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 40.5
+ },
+ "ST|Wernigerode": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 11.1
+ },
+ "ST|Wettin-Löbejün": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 10.4
+ },
+ "ST|Wittenberg": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": true,
+  "border_km": 23.0
+ },
+ "ST|Zeitz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 53.2
+ },
+ "TH|Altenburg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 62.7
+ },
+ "TH|Apolda": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 56.3
+ },
+ "TH|Bad Liebenstein": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 22.1
+ },
+ "TH|Dreißigacker": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 8.1
+ },
+ "TH|Eisenach": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 8.6
+ },
+ "TH|Erfurt": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 55.8
+ },
+ "TH|FoA Arndtadt": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 51.4
+ },
+ "TH|FoA Bleicherode-Südharz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 1.8
+ },
+ "TH|FoA Frauenwald": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 24.6
+ },
+ "TH|FoA Heldburg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 24.1
+ },
+ "TH|FoA Marksuhl": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 11.6
+ },
+ "TH|FoA Oberhof": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 24.1
+ },
+ "TH|FoA Oldisleben": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 20.7
+ },
+ "TH|FoA Paulinzella": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.6
+ },
+ "TH|FoA Schleiz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 4.3
+ },
+ "TH|FoA Stadtroda": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 40.0
+ },
+ "TH|FoA Weida": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 66.9
+ },
+ "TH|Gera": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 51.3
+ },
+ "TH|Greiz": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 32.1
+ },
+ "TH|Hummelshain": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 34.8
+ },
+ "TH|Ilmenau": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 31.9
+ },
+ "TH|Jena": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 47.7
+ },
+ "TH|Kyffhäuserland": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 17.4
+ },
+ "TH|Meiningen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 8.8
+ },
+ "TH|Mühlhausen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 15.1
+ },
+ "TH|Nationalpark Hainich": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 13.7
+ },
+ "TH|Neuhaus": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 8.3
+ },
+ "TH|Nordhausen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 10.8
+ },
+ "TH|Ronneburg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 50.4
+ },
+ "TH|Saalfeld": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 14.2
+ },
+ "TH|Schmalkalden": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.8
+ },
+ "TH|Schmiedefeld": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.2
+ },
+ "TH|Sondershausen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 28.9
+ },
+ "TH|Sonneberg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 2.4
+ },
+ "TH|Springen": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": false,
+  "border_km": 3.4
+ },
+ "TH|Suhl": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 25.3
+ },
+ "TH|Weimar": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 50.7
+ },
+ "TH|Zella-Mehlis": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 29.6
+ },
+ "UB|Deuselbach": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 68.4
+ },
+ "UB|Gehlberg": {
+  "zone": "südl. Sachsen-Anhalt, Thüringen, Sachsen",
+  "sure": true,
+  "border_km": 29.3
+ },
+ "UB|Langen": {
+  "zone": "Hessen, Rheinland-Pfalz, Saarland",
+  "sure": true,
+  "border_km": 42.3
+ },
+ "UB|Lüder-Langenbrügge": {
+  "zone": "Östliches und südliches Niedersachsen",
+  "sure": false,
+  "border_km": 0.4
+ },
+ "UB|Neuglobsow": {
+  "zone": "Berlin, Brandenburg und im nördlichen Sachsen-Anhalt",
+  "sure": false,
+  "border_km": 3.4
+ },
+ "UB|Oberried-Hofsgrund": {
+  "zone": "Baden",
+  "sure": true,
+  "border_km": 67.6
+ },
+ "UB|Sankt Oswald": {
+  "zone": "Niederbayern, Oberpfalz, östl. Oberfranken",
+  "sure": true,
+  "border_km": 82.6
+ },
+ "UB|Westerland": {
+  "zone": "Schleswig-Holstein, Hamburg, nördl. Niedersachsen, Bremen",
+  "sure": true,
+  "border_km": 195.7
+ },
+ "UB|Zingst": {
+  "zone": "Mecklenburg-Vorpommern",
+  "sure": true,
+  "border_km": 91.5
+ },
+ "UB|Zugspitze": {
+  "zone": "Schwaben, Oberbayern",
+  "sure": true,
+  "border_km": 70.3
+ }
+}
