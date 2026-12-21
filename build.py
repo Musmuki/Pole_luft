@@ -272,7 +272,13 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None, gt=None):
     # only promise what the page really shows
     topics = [t for t, on in (("Pollenflug", pol), ("Biowetter", bio)) if on]
     topic = (", ".join(topics) + " und Luftqualität") if topics else "Luftqualität"
-    body = [f'<nav><a href="{BASE}/">Alle Städte</a></nav><h1>{topic} in {html.escape(name)}</h1>',
+    if pol:   # lead with the wording people type: "pollenflug leipzig heute", "... morgen" (Google suggestions, 2026-12-21)
+        rest = ("Biowetter und Luftqualität" if bio else "Luftqualität")
+        heading = f"Pollenflug {name} heute und morgen"
+        title, h1 = f"{heading}: {rest}", f"{html.escape(heading)}<br><small>{rest}</small>"
+    else:
+        title, h1 = f"{topic} heute in {name}", f"{topic} in {html.escape(name)}"
+    body = [f'<nav><a href="{BASE}/">Alle Städte</a></nav><h1>{h1}</h1>',
             f'<p class="sub">Amtliche Daten, automatisch aktualisiert. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>']
     today = summary(name, pol, air, now, bio, uv, gt)
     body.append(f'<p>{html.escape(today)}</p>')
@@ -308,7 +314,6 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None, gt=None):
                     f'<th>Luft</th><th>NO₂</th></tr></thead><tbody>{rows}</tbody></table>'
                     f'<p class="meta">Stickstoffdioxid (NO₂) kommt vor allem aus dem Straßenverkehr: an viel befahrenen Straßen ist er meist '
                     f'deutlich höher als in ruhigeren Lagen. Letzte gemeldete Stunde je Station.</p></section>')
-    title = f"{topic} heute in {name}"
     desc = today if len(today) <= 300 else today[:297].rsplit(" ", 1)[0] + " …"   # search snippet = today's summary
     return page(title, desc, f"/{city['slug']}/", "".join(body))
 

@@ -93,6 +93,11 @@ Diese Zahlen beruhen auf Selbstauskünften. Sie zeigen, wie viele Menschen einen
 <p class="meta">Keine medizinische Beratung. Diese Seite fasst veröffentlichte Studien zusammen und wurde nicht ärztlich geprüft.</p></section>
 """
 
+from datetime import date
+
+# Season year for titles: from October on, people look ahead to next spring. Updates itself on every build.
+SEASON = date.today().year + (1 if date.today().month >= 10 else 0)
+
 _MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
 # (pollen, main months, possible months), 1 = January. Typical times; compiled from several pollen calendars,
 # birch and ragweed edges checked against the Umweltbundesamt indicators GE-I-3 / GE-I-4 (2026-12-21).
@@ -114,7 +119,7 @@ def _calendar_table():
 
 POLLENKALENDER = """<nav><a href="{base}/">Alle Städte</a></nav>
 <h1>Pollenflugkalender: Wann welche Pollen fliegen</h1>
-<p class="sub">Typische Blütezeiten in Deutschland, gültig auch für die Saison 2027. Quellen geprüft im Dezember 2026.</p>
+<p class="sub">Typische Blütezeiten in Deutschland, gültig auch für die Saison """ + str(SEASON) + """. Quellen geprüft im Dezember 2026.</p>
 
 <section><h2>Der Kalender</h2>
 """ + _calendar_table() + """
@@ -144,7 +149,7 @@ Die Stufen beschreiben die erwartete Pollenmenge in der Luft. Wie stark jemand d
 """
 
 ARTICLES = {
-    "pollenflugkalender": ("Pollenflugkalender 2027: Wann welche Pollen fliegen",
+    "pollenflugkalender": (f"Pollenflugkalender {SEASON}: Wann welche Pollen fliegen",
                            "Wann Hasel, Erle, Birke, Gräser, Beifuß und Ambrosia in Deutschland blühen: typische Monate als Tabelle, "
                            "was die Stufen der Pollenvorhersage bedeuten und ob die Pollen mehr werden.",
                            POLLENKALENDER),
