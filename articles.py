@@ -47,56 +47,56 @@ Gerade für Menschen mit Allergie oder Asthma ist frische, pollenarme Luft durch
 
 BIOWETTER = """<nav><a href="{base}/">Alle Städte</a></nav>
 <h1>Biowetter: Was sagt die Forschung?</h1>
-<p class="sub">Erklärseite zum Biowetter auf den Stadtseiten. Stand der Quellen: Dezember 2026.</p>
+<p class="sub">Erklärseite zum Biowetter auf den Stadtseiten. Quellen geprüft im Dezember 2026.</p>
 
-<section><h2>Kurz gesagt</h2>
+<section><h2>Das Wichtigste</h2>
 <ul>
-<li><strong>Hitze und Kälte</strong> belasten den Körper nachweislich – das ist der am besten belegte Teil.</li>
-<li><strong>Kopfschmerzen</strong> und <strong>Schmerzen allgemein</strong> hängen in großen Studien messbar, aber nur <strong>schwach</strong> mit dem Wetter zusammen.</li>
-<li>Für <strong>Gelenk- und Rückenschmerzen bei Regen</strong> fand die größte Studie <strong>keinen Zusammenhang</strong>.</li>
-<li>Wie treffsicher die tägliche Biowetter-Einstufung ist, wurde – soweit wir finden konnten – nicht öffentlich überprüft.</li>
+<li>Dass Hitze den Körper belastet, ist gut belegt.</li>
+<li>Kopfschmerzen und Schmerzen allgemein hängen in großen Studien mit dem Wetter zusammen, aber nur schwach.</li>
+<li>Für Gelenk- und Rückenschmerzen an Regentagen fand die größte Studie keinen Zusammenhang.</li>
+<li>Ob die tägliche Einstufung des Wetterdienstes zutrifft, wurde nach unserer Suche nirgends öffentlich überprüft.</li>
 </ul></section>
 
-<section><h2>Was ist Biowetter?</h2>
-<p>Der Deutsche Wetterdienst (DWD) veröffentlicht täglich „Gefahrenindizes für Wetterfühlige“ für elf Regionen Deutschlands, jeweils für heute, morgen und übermorgen. Bewertet wird, wie stark das Wetter Menschen belasten kann – bei Herz- und Kreislaufbeschwerden (getrennt für niedrigen und hohen Blutdruck), rheumatischen Beschwerden, Asthma und beim allgemeinen Befinden, etwa Kopfschmerz, Schlaf und Konzentration
+<section><h2>Was das Biowetter ist</h2>
+<p>Der Deutsche Wetterdienst (DWD) veröffentlicht jeden Vormittag „Gefahrenindizes für Wetterfühlige“ für elf Regionen Deutschlands, jeweils für heute, morgen und übermorgen. Bewertet werden Herz und Kreislauf (getrennt für niedrigen und hohen Blutdruck), rheumatische Beschwerden, Asthma und das allgemeine Befinden, darunter Kopfschmerz, Schlaf und Konzentration
 (<a href="https://opendata.dwd.de/climate_environment/health/alerts/Beschreibung_biowetter.pdf">DWD, Beschreibung der Daten</a>).</p>
-<p>Grundlage sind nicht Messungen am Menschen, sondern <strong>Wetterlagen</strong>: Temperatur, Schwüle, Luftdruck, durchziehende Fronten. Die Medizin-Meteorologie ordnet jedem Tag eine Wetterklasse zu und schätzt aus Erfahrung und Statistik ein, bei welchen Lagen bestimmte Beschwerden häufiger auftreten. Das Biowetter sagt also: „Bei diesem Wetter haben empfindliche Menschen öfter Probleme“ – nicht: „Sie bekommen heute Kopfschmerzen“.</p></section>
+<p>Gemessen wird dabei nichts am Menschen. Der DWD ordnet jedem Tag eine Wetterklasse zu, etwa nach Temperatur, Schwüle, Luftdruck und durchziehenden Fronten, und schätzt aus Erfahrung und Statistik ab, bei welchen Wetterklassen bestimmte Beschwerden häufiger vorkommen. Eine Warnung bedeutet also, dass empfindliche Menschen bei solchem Wetter öfter Probleme haben. Sie sagt nicht voraus, dass jemand an diesem Tag Beschwerden bekommt.</p></section>
 
-<section><h2>Wie viele Menschen sind wetterfühlig?</h2>
-<p>In Befragungen nennt sich etwa jeder zweite Erwachsene in Deutschland wetterfühlig: 54 Prozent im Jahr 2001, 50 Prozent in einer Umfrage von DWD und Institut für Demoskopie Allensbach im Jahr 2013. Am häufigsten genannt werden Kopfschmerzen und Migräne
+<section><h2>Wie viele Menschen sich wetterfühlig nennen</h2>
+<p>Bei einer repräsentativen Umfrage im Januar 2013 gaben 50 Prozent der Befragten an, dass das Wetter ihre Gesundheit beeinflusst, 18 Prozent davon stark. 2001 waren es mit denselben Fragen 54 Prozent. Am häufigsten nannten sie Kopfschmerzen und Migräne (59 Prozent), danach Müdigkeit
 (<a href="https://meetingorganizer.copernicus.org/EMS2013/EMS2013-96.pdf">Koppe u. a., DWD, 2013</a>).
-Das sind Selbstauskünfte: Sie zeigen, wie viele Menschen einen Zusammenhang spüren, nicht, wie groß er tatsächlich ist.</p></section>
+Diese Zahlen beruhen auf Selbstauskünften. Sie zeigen, wie viele Menschen einen Zusammenhang empfinden, aber nicht, wie stark er ist.</p></section>
 
-<section><h2>Was die Forschung zu einzelnen Beschwerden zeigt</h2>
-<table><thead><tr><th>Beschwerde</th><th>Beleglage</th><th>Was Studien fanden</th></tr></thead><tbody>
-<tr><th scope="row">Hitze und Kälte</th><td><span class="lvl p6">stark</span></td><td>Hitze erhöht Erkrankungen und Todesfälle deutlich, vor allem bei älteren Menschen. Das Robert Koch-Institut schätzt für die Sommer 2023 und 2024 jeweils rund 3.000 hitzebedingte Todesfälle in Deutschland, meist bei Menschen ab 75 Jahren
+<section><h2>Was Studien zu einzelnen Beschwerden fanden</h2>
+<table><thead><tr><th>Beschwerde</th><th>Beleglage</th><th>Ergebnis</th></tr></thead><tbody>
+<tr><th scope="row">Hitze</th><td><span class="lvl p6">gut belegt</span></td><td>Das Robert Koch-Institut schätzt für die Sommer 2023 und 2024 jeweils rund 3.000 Todesfälle in Deutschland, die auf Hitze zurückgehen, die meisten bei Menschen ab 75 Jahren
 (<a href="https://edoc.rki.de/handle/176904/12682">RKI, Epidemiologisches Bulletin 19/2025</a>).</td></tr>
-<tr><th scope="row">Kopfschmerzen</th><td><span class="lvl p3">schwach</span></td><td>Bei 7.054 Notaufnahme-Patienten in Boston war das Risiko schwerer Kopfschmerzen nach einem Temperaturanstieg um 5 °C um etwa 7,5 Prozent erhöht; sinkender Luftdruck hatte einen kleineren Effekt
+<tr><th scope="row">Kopfschmerzen</th><td><span class="lvl p3">schwach</span></td><td>Bei 7.054 Notaufnahme-Patienten in Boston lag das Risiko für schwere Kopfschmerzen um etwa 7,5 Prozent höher, wenn es in den 24 Stunden davor 5 °C wärmer war als an Vergleichstagen. Niedriger Luftdruck hatte einen kleineren Effekt
 (<a href="https://pubmed.ncbi.nlm.nih.gov/19273827/">Mukamal u. a., Neurology 2009</a>).</td></tr>
-<tr><th scope="row">Schmerzen allgemein</th><td><span class="lvl p3">schwach</span></td><td>In der britischen Smartphone-Studie „Cloudy with a Chance of Pain“ (2.658 Menschen mit chronischen Schmerzen, 15 Monate) waren Schmerztage bei hoher Luftfeuchtigkeit und Wind etwas häufiger. Regen spielte keine Rolle; ein Zusammenhang mit dem Luftdruck zeigte sich nur bei Menschen, die schon vorher fest daran glaubten
+<tr><th scope="row">Schmerzen allgemein</th><td><span class="lvl p3">schwach</span></td><td>In einer britischen Smartphone-Studie meldeten 2.658 Menschen mit chronischen Schmerzen 15 Monate lang täglich ihre Beschwerden. An feuchten und windigen Tagen waren Schmerzen etwas häufiger, Regen spielte keine Rolle. Ein Zusammenhang mit dem Luftdruck zeigte sich nur bei Teilnehmenden, die schon vorher fest daran geglaubt hatten
 (<a href="https://pubmed.ncbi.nlm.nih.gov/31667359/">Dixon u. a., npj Digital Medicine 2019</a>).</td></tr>
-<tr><th scope="row">Gelenk- und Rückenschmerzen bei Regen</th><td><span class="lvl p0">kein Zusammenhang</span></td><td>11,7 Millionen Arztbesuche älterer US-Bürger: An Regentagen gab es nicht mehr Besuche wegen Gelenk- oder Rückenschmerzen, auch nicht bei rheumatoider Arthritis
+<tr><th scope="row">Gelenk- und Rückenschmerzen bei Regen</th><td><span class="lvl p0">kein Zusammenhang</span></td><td>Ausgewertet wurden 11,7 Millionen Arztbesuche älterer Menschen in den USA. An Regentagen gab es nicht mehr Besuche wegen Gelenk- oder Rückenschmerzen, auch nicht bei rheumatoider Arthritis
 (<a href="https://pubmed.ncbi.nlm.nih.gov/29237605/">Jena u. a., BMJ 2017</a>).</td></tr>
-<tr><th scope="row">Stimmung, Schlaf, Konzentration</th><td><span class="lvl p1">kaum untersucht</span></td><td>Es gibt wenige belastbare Studien; die meisten beruhen auf Selbstauskünften.</td></tr>
+<tr><th scope="row">Stimmung, Schlaf, Konzentration</th><td><span class="lvl p1">kaum untersucht</span></td><td>Belastbare Studien sind selten, die meisten beruhen auf Selbstauskünften.</td></tr>
 </tbody></table></section>
 
-<section><h2>Warum spüren so viele Menschen das Wetter?</h2>
-<p>Ein Teil ist echt: Hitze belastet Herz und Kreislauf, Kälte verengt Gefäße, und manche Menschen reagieren nachweislich auf Temperatursprünge. Ein anderer Teil ist Wahrnehmung: Wer erwartet, dass ein Wetterwechsel Beschwerden bringt, achtet an solchen Tagen stärker darauf und erinnert sich besser daran. Die Smartphone-Studie zeigt das gut – der Luftdruck „wirkte“ nur bei denen, die schon daran glaubten.</p></section>
+<section><h2>Warum so viele Menschen das Wetter spüren</h2>
+<p>Ein Teil der Beschwerden hat körperliche Gründe, bei Hitze ist das eindeutig. Ein anderer Teil hat mit Erwartung zu tun: Wer bei einem Wetterwechsel mit Beschwerden rechnet, achtet an solchen Tagen genauer auf seinen Körper und erinnert sich später eher daran. Die Smartphone-Studie passt dazu, denn der Luftdruck spielte nur bei denen eine Rolle, die vorher schon an diesen Zusammenhang glaubten.</p></section>
 
-<section><h2>Wie man das Biowetter sinnvoll nutzt</h2>
+<section><h2>Wie man das Biowetter nutzen kann</h2>
 <ul>
-<li>Bei <strong>Hitze</strong> ernst nehmen: viel trinken, Anstrengung in die kühleren Stunden legen, auf ältere Angehörige achten.</li>
-<li>Bei Kopfschmerz oder Migräne: als <strong>Hinweis</strong> nehmen, nicht als Vorhersage. Ein eigenes Beschwerde-Tagebuch zeigt besser, ob das Wetter bei einem selbst wirklich eine Rolle spielt.</li>
-<li>Bei anhaltenden oder starken Beschwerden: ärztlich abklären lassen, statt sie dem Wetter zuzuschreiben.</li>
+<li>Hitzewarnungen ernst nehmen: genug trinken, Anstrengung in die kühleren Stunden verlegen und nach älteren Angehörigen sehen.</li>
+<li>Bei Kopfschmerz oder Migräne die Einstufung als Hinweis lesen, nicht als Vorhersage. Ob das Wetter bei einem selbst eine Rolle spielt, zeigt ein Beschwerde-Tagebuch über einige Wochen zuverlässiger.</li>
+<li>Anhaltende oder starke Beschwerden ärztlich abklären lassen, statt sie dem Wetter zuzuschreiben.</li>
 </ul>
 <p>Das aktuelle Biowetter für Ihre Region steht auf den <a href="{base}/">Stadtseiten</a>.</p>
-<p class="meta">Keine medizinische Beratung. Diese Seite fasst veröffentlichte Studien zusammen; sie ist nicht von einer Ärztin oder einem Arzt geprüft.</p></section>
+<p class="meta">Keine medizinische Beratung. Diese Seite fasst veröffentlichte Studien zusammen und wurde nicht ärztlich geprüft.</p></section>
 """
 
 ARTICLES = {
-    "biowetter": ("Biowetter: Was sagt die Forschung? Wetterfühligkeit im Faktencheck",
-                  "Biowetter des Deutschen Wetterdienstes: Was es misst, wie viele Menschen wetterfühlig sind und was Studien zu Hitze, "
-                  "Kopfschmerz und Gelenkschmerzen wirklich zeigen – mit Quellen.",
+    "biowetter": ("Biowetter: Was sagt die Forschung zur Wetterfühligkeit?",
+                  "Wie das Biowetter des Deutschen Wetterdienstes entsteht, wie viele Menschen sich wetterfühlig nennen und was Studien zu Hitze, "
+                  "Kopfschmerz und Gelenkschmerzen gefunden haben, mit Quellen.",
                   BIOWETTER),
 }
 # LUFTIONEN is kept but NOT published (Pascal, 2026-12-21: "just biowetter"). To publish it, add:

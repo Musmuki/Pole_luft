@@ -206,7 +206,7 @@ def bio_section(name, bio, head):
             f'Heute = Nachmittag; morgen und übermorgen = der ungünstigere Tagesteil. Das ist eine Einschätzung des Wetterdienstes, '
             f'wie das Wetter wetterfühlige Menschen belasten kann. Wie stark solche Wettereinflüsse wirken, ist wissenschaftlich '
             f'nicht eindeutig belegt. Keine medizinische Beratung. '
-            f'Mehr dazu: <a href="{BASE}/biowetter/">Biowetter – was sagt die Forschung?</a></p></section>')
+            f'<a href="{BASE}/biowetter/">Was die Forschung zum Biowetter sagt</a></p></section>')
 
 
 def uv_section(uv, head):
