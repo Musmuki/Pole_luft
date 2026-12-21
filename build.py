@@ -12,6 +12,7 @@ import os
 import re
 import shutil
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -36,9 +37,18 @@ AIR_INDEX = ["sehr gut", "gut", "mäßig", "schlecht", "sehr schlecht"]
 WD = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 
 
-def get_json(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        return json.loads(r.read().decode("utf-8"))
+def get_json(url, tries=4):
+    # The public data services fail now and then for a moment (seen: HTTP 410, timeouts);
+    # one such hiccup used to fail the whole build and leave the site stale.
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except (OSError, ValueError) as e:   # URLError/HTTPError/timeout are OSError; bad JSON is ValueError
+            if i == tries - 1:
+                raise
+            print(f"retry {i + 1} after {type(e).__name__}: {url[:80]}", file=sys.stderr)
+            time.sleep(5 * (i + 1))
 
 
 def slugify(text):
