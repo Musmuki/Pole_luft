@@ -93,7 +93,61 @@ Diese Zahlen beruhen auf Selbstauskünften. Sie zeigen, wie viele Menschen einen
 <p class="meta">Keine medizinische Beratung. Diese Seite fasst veröffentlichte Studien zusammen und wurde nicht ärztlich geprüft.</p></section>
 """
 
+_MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
+# (pollen, main months, possible months), 1 = January. Typical times; compiled from several pollen calendars,
+# birch and ragweed edges checked against the Umweltbundesamt indicators GE-I-3 / GE-I-4 (2026-12-21).
+_SEASONS = [("Hasel", {2, 3}, {12, 1, 4}), ("Erle", {2, 3}, {1, 4}), ("Esche", {4}, {3, 5}), ("Birke", {4}, {3, 5}),
+            ("Gräser", {5, 6, 7}, {4, 8, 9}), ("Roggen", {5, 6}, {7}), ("Beifuß", {7, 8}, {9}), ("Ambrosia", {8, 9}, {7, 10})]
+
+
+def _calendar_table():
+    head = "".join(f"<th>{m}</th>" for m in _MONTHS)
+    rows = ""
+    for name, main, maybe in _SEASONS:
+        cells = "".join('<td><span class="lvl p5">●</span></td>' if m in main else
+                        '<td><span class="lvl p2">○</span></td>' if m in maybe else '<td></td>' for m in range(1, 13))
+        rows += f'<tr><th scope="row">{name}</th>{cells}</tr>'
+    return (f'<div style="overflow-x:auto"><table class="cal"><thead><tr><th>Pollen</th>{head}</tr></thead>'
+            f'<tbody>{rows}</tbody></table></div>'
+            '<p class="meta">● Hauptblüte, ○ möglich, je nach Witterung und Region.</p>')
+
+
+POLLENKALENDER = """<nav><a href="{base}/">Alle Städte</a></nav>
+<h1>Pollenflugkalender: Wann welche Pollen fliegen</h1>
+<p class="sub">Typische Blütezeiten in Deutschland, gültig auch für die Saison 2027. Quellen geprüft im Dezember 2026.</p>
+
+<section><h2>Der Kalender</h2>
+""" + _calendar_table() + """
+<p>Die Monate sind typische Zeiträume. Wann eine Pflanze in einem bestimmten Jahr zu blühen beginnt, hängt vor allem vom Wetter ab: Nach einem milden Winter kann die Hasel schon im Dezember oder Januar stäuben, nach einem kalten erst im März. Im Süden und Westen beginnt die Saison meist früher als im Norden und in den Mittelgebirgen. Für den aktuellen Stand ist deshalb die tägliche Vorhersage verlässlicher als jeder Kalender.</p></section>
+
+<section><h2>Die acht Pollenarten im Überblick</h2>
+<ul>
+<li>Hasel und Erle eröffnen das Jahr. Sie blühen bei milder Witterung oft schon im Februar, manchmal früher.</li>
+<li>Esche und Birke folgen im Frühjahr. Die Birkenpollensaison beginnt nach Angaben des Umweltbundesamts meist frühestens Ende März und kann sehr hohe Konzentrationen bringen
+(<a href="https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/gesundheit/ge-i-3/indikator">Umweltbundesamt, Indikator Birkenpollen</a>).</li>
+<li>Gräser sind für viele Heuschnupfen-Betroffene die wichtigste Gruppe. Ihre Hauptzeit liegt im Frühsommer, einzelne Arten blühen bis in den Spätsommer.</li>
+<li>Roggen ist ein Getreide aus der Familie der Gräser und blüht im Mai und Juni, vor allem in der Nähe von Feldern.</li>
+<li>Beifuß blüht im Hochsommer an Wegrändern und auf Brachflächen.</li>
+<li>Ambrosia (Beifuß-Ambrosie) blüht spät im Jahr. Wo sie sich angesiedelt hat, verlängert sie die Pollenzeit bis in den Oktober
+(<a href="https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/gesundheit/ge-i-4/indikator">Umweltbundesamt, Indikator Ambrosiapollen</a>).</li>
+</ul></section>
+
+<section><h2>Werden die Pollen mehr?</h2>
+<p>Für Birkenpollen hat das Umweltbundesamt die Messungen von 1995 bis 2021 ausgewertet. Im Osten und Süden Deutschlands sind die jährlichen Pollenmengen deutlich gestiegen, für Deutschland insgesamt zeigt sich bisher kein gesicherter Trend. Bei Ambrosia gibt es ebenfalls noch keinen gesicherten Trend (Quellen wie oben).</p></section>
+
+<section><h2>Was die Stufen der Vorhersage bedeuten</h2>
+<p>Der Deutsche Wetterdienst sagt für jede der acht Pollenarten eine Belastung in sieben Stufen voraus: keine (0), keine bis gering (0–1), gering (1), gering bis mittel (1–2), mittel (2), mittel bis hoch (2–3) und hoch (3)
+(<a href="https://opendata.dwd.de/climate_environment/health/alerts/Beschreibung_pollen_s31fg.pdf">DWD, Beschreibung der Daten</a>).
+Die Stufen beschreiben die erwartete Pollenmenge in der Luft. Wie stark jemand darauf reagiert, ist sehr unterschiedlich.</p>
+<p>Die aktuelle Vorhersage steht auf den <a href="{base}/">Stadtseiten</a>, sofern sich der Ort eindeutig einer Vorhersageregion zuordnen lässt.</p>
+<p class="meta">Keine medizinische Beratung. Bei Heuschnupfen oder Asthma helfen Ärztin oder Arzt bei der Wahl der Behandlung.</p></section>
+"""
+
 ARTICLES = {
+    "pollenflugkalender": ("Pollenflugkalender 2027: Wann welche Pollen fliegen",
+                           "Wann Hasel, Erle, Birke, Gräser, Beifuß und Ambrosia in Deutschland blühen: typische Monate als Tabelle, "
+                           "was die Stufen der Pollenvorhersage bedeuten und ob die Pollen mehr werden.",
+                           POLLENKALENDER),
     "biowetter": ("Biowetter: Was sagt die Forschung zur Wetterfühligkeit?",
                   "Wie das Biowetter des Deutschen Wetterdienstes entsteht, wie viele Menschen sich wetterfühlig nennen und was Studien zu Hitze, "
                   "Kopfschmerz und Gelenkschmerzen gefunden haben, mit Quellen.",

@@ -163,6 +163,7 @@ thead th{border-top:0;font-weight:600}small{color:var(--muted);font-weight:400}t
 .parts{list-style:none;padding:0;margin:0}.parts li{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:6px 0;border-top:1px solid var(--line);align-items:center}
 .cities{columns:2 180px;padding:0;list-style:none;margin:0}.cities li{padding:2px 0}
 footer{color:var(--muted);font-size:.85rem}a{color:inherit}nav{margin-bottom:16px;font-size:.9rem}
+.cal th,.cal td{text-align:center;padding:4px 2px;font-size:.85rem}.cal tbody th{text-align:left}.cal .lvl{padding:0 6px}
 @media (max-width:480px){th,td{padding:6px 2px}.lvl{font-size:.75rem;padding:2px 6px;white-space:normal}}"""
 
 FOOTER = """<footer><p>Quellen: <a href="https://opendata.dwd.de/climate_environment/health/alerts/">DWD Pollenflug-Gefahrenindex, Biowetter und UV-Gefahrenindex</a>,
@@ -258,7 +259,7 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None):
         body.append(f'<section><h2>Pollenflug-Vorhersage</h2><table><thead><tr><th>Pollen</th>{head}</tr></thead>'
                     f'<tbody>{rows}</tbody></table><p class="meta">Deutscher Wetterdienst, Region {html.escape(pol["region"])}. '
                     f'Vorhersage vom {html.escape(str(pollen_updated))}. Die Stufen beschreiben die Pollenmenge in der Luft, '
-                    f'nicht wie stark jemand reagiert.</p></section>')
+                    f'nicht wie stark jemand reagiert. <a href="{BASE}/pollenflugkalender/">Pollenflugkalender: wann welche Pollen fliegen</a></p></section>')
     if bio:
         body.append(bio_section(name, bio, head))
     if uv:
