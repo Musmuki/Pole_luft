@@ -87,7 +87,7 @@ UV_LEVELS = [(2, "niedrig", 1), (5, "mäßig", 2), (7, "hoch", 4), (10, "sehr ho
 
 def bio_step(value):
     v = (value or "").lower()
-    for words, step in ((("extrem",), 6), (("hoch", "stark"), 5), (("mäßig", "mittel"), 3), (("gering", "schwach"), 2), (("kein",), 0)):
+    for words, step in ((("extrem",), 6), (("hoch", "hohe", "stark"), 5), (("mäßig", "mittel"), 3), (("gering", "schwach"), 2), (("kein",), 0)):
         if any(w in v for w in words):
             return step
     return None
@@ -213,6 +213,30 @@ def uv_section(uv, head):
             f'Ab UV-Index 3 wird Sonnenschutz empfohlen.</p></section>')
 
 
+def summary(name, pol, air, now, bio=None, uv=None):
+    """One plain sentence per topic for today, built only from the data shown below it."""
+    parts = []
+    if pol:
+        active = [(n, vals[0]) for n, vals in pol["rows"] if vals[0] in POLLEN_LEVELS and POLLEN_LEVELS[vals[0]][1] > 0]
+        parts.append("Pollenflug: " + (", ".join(f"{n} {POLLEN_LEVELS[v][0]}" for n, v in active) if active
+                                       else "derzeit keine Belastung") + ".")
+    if bio:
+        rows = bio[1]
+        hits = [label for label in list(BIO_SUB.values()) + list(BIO_SHORT.values())
+                if (bio_step((rows.get(label) or {}).get("today_afternoon")) or 0) > 0]
+        parts.append("Biowetter: " + (("Belastung möglich für " + ", ".join(hits)) if hits
+                                      else "kein besonderer Wettereinfluss erwartet") + ".")
+    if uv and isinstance(uv.get("today"), (int, float)):
+        v = uv["today"]
+        parts.append(f"UV-Index heute höchstens {v:g} ({next(t for limit, t, _ in UV_LEVELS if v <= limit)}).")
+    if air:
+        s, a = air[0]
+        txt = f"Luftqualität: {air_class(a['index'])} (Station {s['name']})"
+        others = [f"{s2['name']} {air_class(a2['index'])}" for s2, a2 in air[1:]]
+        parts.append(txt + (", weitere Stationen: " + ", ".join(others) if others else "") + ".")
+    return f"Heute in {name} ({WD[now.weekday()]} {now:%d.%m.}): " + " ".join(parts)
+
+
 def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None):
     name = city["name"]
     days = [now.date() + timedelta(days=i) for i in range(3)]
@@ -223,6 +247,8 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None):
     topic = (", ".join(topics) + " und Luftqualität") if topics else "Luftqualität"
     body = [f'<nav><a href="{BASE}/">Alle Städte</a></nav><h1>{topic} in {html.escape(name)}</h1>',
             f'<p class="sub">Amtliche Daten, automatisch aktualisiert. Stand: {now:%d.%m.%Y, %H:%M} Uhr.</p>']
+    today = summary(name, pol, air, now, bio, uv)
+    body.append(f'<p>{html.escape(today)}</p>')
     if pol:
         rows = "".join(f'<tr><th scope="row">{html.escape(n)}</th>{"".join(pollen_cell(v) for v in vals)}</tr>'
                        for n, vals in pol["rows"])
@@ -254,9 +280,7 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None):
                     f'<p class="meta">Stickstoffdioxid (NO₂) kommt vor allem aus dem Straßenverkehr: an viel befahrenen Straßen ist er meist '
                     f'deutlich höher als in ruhigeren Lagen. Letzte gemeldete Stunde je Station.</p></section>')
     title = f"{topic} heute in {name}"
-    dwd = [t for t, on in (("Pollenflug-Vorhersage", pol), ("Biowetter", bio), ("UV-Index", uv)) if on]
-    desc = (f"{', '.join(dwd)} (DWD) und aktuelle Luftqualität (Umweltbundesamt) für {name}, automatisch aktualisiert." if dwd
-            else f"Aktuelle Luftqualität in {name}: Messwerte des Umweltbundesamts, stündlich aktualisiert.")
+    desc = today if len(today) <= 300 else today[:297].rsplit(" ", 1)[0] + " …"   # search snippet = today's summary
     return page(title, desc, f"/{city['slug']}/", "".join(body))
 
 
@@ -328,7 +352,8 @@ def main():
     if SITE_URL:
         urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built]
         (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                         + "".join(f"<url><loc>{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
+                                         + "".join(f"<url><loc>{u}</loc><lastmod>{now.isoformat(timespec='minutes')}</lastmod></url>" for u in urls)
+                                         + "</urlset>", encoding="utf-8")
         (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     with_pollen = sum(1 for c in built if regions.get(f'{c["state"]}|{c["name"]}', {}).get("sure"))
     n_bio = sum(1 for c in built if c["extras"][0])
