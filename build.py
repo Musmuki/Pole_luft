@@ -348,6 +348,12 @@ def main():
              + '</ul></section>')
     (OUT / "index.html").write_text(page(SITE_NAME, "Pollenflug-Vorhersage und aktuelle Luftqualität für Orte in Deutschland, "
                                          "amtliche Daten, automatisch aktualisiert.", "/", index), encoding="utf-8")
+    # Without 404.html Cloudflare Pages answers every unknown address with the start page and status 200 ("soft 404").
+    (OUT / "404.html").write_text(page("Seite nicht gefunden", "Diese Seite gibt es nicht.", "/404.html",
+                                       f'<h1>Seite nicht gefunden</h1><p class="sub">Diese Adresse gibt es auf Pollen &amp; Luft heute nicht '
+                                       f'(mehr).</p><p><a href="{BASE}/">Zur Übersicht aller Städte</a></p>').replace(
+                                           '<head>', '<head><meta name="robots" content="noindex">', 1).replace(
+                                           f'<link rel="canonical" href="{SITE_URL}/404.html">', ''), encoding="utf-8")
     for slug, (a_title, a_desc, a_body) in ARTICLES.items():   # hand-written explainer pages
         (OUT / slug).mkdir()
         (OUT / slug / "index.html").write_text(page(a_title, a_desc, f"/{slug}/", a_body.replace("{base}", BASE)), encoding="utf-8")
