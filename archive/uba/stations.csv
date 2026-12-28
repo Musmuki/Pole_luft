@@ -2403,3 +2403,6 @@ id,code,name,city,latitude,longitude,active_from,active_to,setting_short_name,ty
 10558,DEBW251,Karlsruhe-Süd,Karlsruhe,48.9826,8.3713,2027-01-01,,städtisch,Hintergrund
 10559,DENW447,Mönchengladbach Korschenbroicher Straße,Mönchengladbach,51.1919,6.4451,2026-11-11,,städtisch,Verkehr
 10560,DEBY204,Eitting,Eitting,48.3619,11.8841,2027-01-01,,ländlich,Hintergrund
+10561,DEHB015,Georgstrasse,Bremerhaven,53.5301,8.5897,2027-01-01,,städtisch,Verkehr
+10562,DENI182,Hannover Am Welfenplatz,Hannover,52.3863,9.7410,2026-12-11,,städtisch,Hintergrund
+10563,DENW448,Recklinghausen Königswall,Recklinghausen,51.6124,7.1953,2026-12-10,,städtisch,Verkehr
