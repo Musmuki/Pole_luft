@@ -25,3 +25,10 @@ mean of the day, same rule, `o3_hours`), all µg/m³. `uba/stations.csv`: all st
 UBA values of the current year are preliminary and can be corrected later.
 
 Source: Umweltbundesamt, https://luftdaten.umweltbundesamt.de , Datenlizenz Deutschland – Namensnennung – Version 2.0.
+
+## es: measured air and pollen of Spain
+
+`tools/archive_es.py`, daily. `<date>_air.csv`: daily means of PM2.5, PM10, NO2 and the highest 8-hour mean of ozone (µg/m³) per
+station, `stations.csv` positions, `<date>_pollen.csv`: grains per m³ per station and plant, `latest.json`: the newest days.
+Sources: European Environment Agency (EEA) up-to-date data (CC BY 4.0), MITECO station list, Comunidad de Madrid Red Palinocam
+(CC BY), Open Data Euskadi (CC BY 4.0). Preliminary values; times as delivered by the EEA.

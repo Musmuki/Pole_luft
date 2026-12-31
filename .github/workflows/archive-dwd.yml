@@ -1,7 +1,8 @@
-name: Archive DWD forecasts and UBA measurements
+name: Archive public air and pollen data (Germany, Spain)
 
 # Once a day, save the four public DWD health forecast files (pollen, Biowetter, thermal index, UV) and
 # yesterday's measured air quality of all UBA stations (one small CSV) into archive/dwd and archive/uba.
+# Also the measured air and pollen of Spain (archive/es, read by the EARTH phone app as latest.json).
 # DWD keeps no public history, so this builds one. Public data only, no location involved.
 # The commit message contains [skip ci] on purpose: an archive commit must not start a Cloudflare build
 # (the site does not use the archive yet; the regular refresh job keeps the site current).
@@ -31,6 +32,11 @@ jobs:
       - name: Save yesterday's measured air quality (UBA, all stations, one small CSV)
         if: always()
         run: python3 tools/archive_uba.py
+      - name: Save measured air and pollen of Spain (EEA, Madrid region, Basque Country)
+        if: always()
+        run: |
+          python3 -m pip install -q --user --break-system-packages pyarrow==21.0.0
+          python3 tools/archive_es.py
       - name: Commit
         if: always()
         run: |
@@ -38,6 +44,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add archive
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
-          git commit -m "archive: DWD forecasts and UBA measurements $(date -u +%F) [skip ci]"
+          git commit -m "archive: DWD forecasts, UBA and Spanish measurements $(date -u +%F) [skip ci]"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
           exit 1

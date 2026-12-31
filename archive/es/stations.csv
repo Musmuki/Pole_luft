@@ -1,0 +1,625 @@
+station,name,type,latitude,longitude
+01022001,El Ciego,trafico,42.51833,-2.61944
+01036004,Llodio,trafico,43.14407,-2.96337
+01051001,Agurain,fondo,42.849,-2.3937
+01055001,Valderejo,fondo,42.8752,-3.2317
+01059008,Avenida Gasteiz,trafico,42.8548,-2.6807
+01059009,Tres Marzo,trafico,42.85607,-2.66779
+01059012,Los Herran,trafico,42.84361,-2.66139
+02003001,Albacete,fondo,38.9793,-1.8521
+02003002,Albacete - Parque Tecnologico,fondo,38.9808,-1.8452
+03002002,Agost,industrial,38.43606,-0.63804
+03009006,Alcoi - Verge Dels Lliris,fondo,38.70639,-0.46694
+03014006,Alacant-El Plá,trafico,38.35944,-0.47194
+03014008,Alacant-Florida-Babel,fondo,38.34028,-0.50667
+03014009,Alacant - Rabassa,industrial,38.35111,-0.51389
+03031002,Benidorm,fondo,38.57139,-0.14667
+03065006,Elx-Agroalimentari,fondo,38.24222,-0.68278
+03065007,Elx-Parc De Bombers,trafico,38.25917,-0.7175
+03066003,Elda-Lacy,fondo,38.45472,-0.80333
+03099002,Orihuela,fondo,38.08472,-0.85278
+03105001,El Pinós,fondo,38.45167,-1.06472
+03133002,Torrevieja,trafico,37.99111,-0.69
+03140001,Villena Parque Feria,fondo,38.63943,-0.87241
+04013004,Mediterráneo,trafico,36.84133,-2.44672
+04013005,El Boticario,fondo,36.86495,-2.3905
+04013006,Puerto De Almería,industrial,36.8368,-2.4779
+04022001,Bédar,fondo,37.19299,-1.97908
+04024001,Benahadux,industrial,36.9231,-2.46322
+04032005,Pza. Del Castillo,industrial,36.9968,-1.8954
+04032006,Llano De Don Antonio,industrial,37.0047,-1.9344
+04035002,Palomares,industrial,37.255,-1.7817
+04064001,Mojácar,fondo,37.1388,-1.8422
+04066003,Rodalquilar,industrial,36.84745,-2.03819
+04066007,La Joya,industrial,36.95,-1.96148
+04066008,Fernán Pérez,industrial,36.8951,-2.0467
+04066009,La Granatilla,industrial,36.9581,-2.1592
+04902001,El Ejido,fondo,36.76972,-2.81097
+05019002,Ávila 2,fondo,40.66472,-4.70083
+06015001,Badajoz,fondo,38.88759,-7.01139
+06016999,Barcarrota,fondo,38.47278,-6.92333
+06022001,Burguillos Del Cerro,fondo,38.37031,-6.58865
+06070001,Jerez De Los Caballeros,fondo,38.32656,-6.75742
+06081001,Medina De Las Torres,fondo,38.33897,-6.41548
+06083001,Merida,fondo,38.90622,-6.33923
+06158001,Zafra,fondo,38.42795,-6.39735
+07003001,S'Albufera,fondo,39.79117,3.07525
+07003004,Alcudia I,fondo,39.83482,3.14543
+07010001,Hospital Joan March,fondo,39.67883,2.68778
+07015001,Ciutadella De Menorca,fondo,40.01061,3.85758
+07019001,Menut,fondo,39.83025,2.90072
+07026001,Can Misses,industrial,38.91503,1.41542
+07026002,Dalt Vila,industrial,38.9072,1.4349
+07032002,Pous,industrial,39.89092,4.25297
+07032003,Port De Mao,industrial,39.89259,4.25703
+07032999,Mahón,fondo,39.87611,4.32389
+07040002,Foners,trafico,39.57125,2.65703
+07040003,Bellver,fondo,39.56453,2.62169
+07040004,Uib-Parc Bit,fondo,39.63556,2.64806
+07040006,Sant Joan De Déu,industrial,39.54769,2.70111
+07040007,Son Llatzer,industrial,39.5727,2.7031
+07042001,Can Llompart,fondo,39.8408,3.0282
+07044001,Sa Pobla,fondo,39.74847,3.016
+07046001,Sant Antoni De Portmany,fondo,38.99439,1.31014
+07054001,Torrent-Santa Eulalia,fondo,38.9358,1.43291
+08015021,Badalona (Mont-Roig - Ausiàs March),fondo,41.444,2.2379
+08019004,Barcelona (El Poblenou),fondo,41.4039,2.2045
+08019042,Barcelona (Sants),fondo,41.3788,2.1331
+08019043,Barcelona (L'Eixample),trafico,41.3853,2.1538
+08019044,Barcelona (Gràcia - Sant Gervasi),trafico,41.3996,2.1524
+08019050,Barcelona (Ciutadella),fondo,41.3864,2.1874
+08019054,Barcelona (Parc De La Vall D'Hebron),fondo,41.4261,2.148
+08019057,Barcelona (Palau Reial),fondo,41.3875,2.1151
+08019058,Barcelona (Observatori Fabra),fondo,41.4189,2.1237
+08022006,Berga (Poliesportiu),fondo,42.0979,1.8482
+08074005,Cubelles (Poliesportiu),industrial,41.2022,1.6722
+08074006,Cubelles (Poliesportiu),fondo,41.2022,1.6722
+08089005,Gavà (Parc Del Mil·Leni),fondo,41.3031,1.9915
+08096014,Granollers (Francesc Macià),trafico,41.5987,2.2871
+08101001,L'Hospitalet De Llobregat (Av. Del Torrent Gornal),fondo,41.3705,2.115
+08102005,Igualada (La Masuca),industrial,41.5776,1.6259
+08102007,Igualada (Virtut-Delicies),fondo,41.5776,1.6259
+08112003,Manlleu (Hospital Comarcal),fondo,42.0033,2.2873
+08113007,Manresa (Pl. D'Espanya),trafico,41.7303,1.8253
+08114006,Martorell (Poliesportiu Municipal),fondo,41.4756,1.9232
+08121013,Mataró (Passeig Dels Molins),fondo,41.5472,2.4433
+08124009,Mollet Del Vallès (Ap7 Km. 139),trafico,41.5492,2.2121
+08125002,Montcada I Reixac (Pl. De Lluís Companys),trafico,41.4821,2.1885
+08125013,Montcada I Reixac (Can Sant Joan),industrial,41.4698,2.1842
+08137001,Montseny (La Castanya),fondo,41.7793,2.358
+08157003,Pallejà (Roca De Vilana),industrial,41.4153,1.9905
+08169008,El Prat De Llobregat (Jardins De La Pau),fondo,41.3215,2.0977
+08169009,El Prat De Llobregat (Cem Sagnier),fondo,41.3218,2.0821
+08184006,Rubí (Ca N'Oriol),fondo,41.4921,2.0425
+08187012,Sabadell (Gran Via),trafico,41.5612,2.1014
+08194008,Sant Adrià De Besòs (Olímpic),trafico,41.4256,2.2222
+08196001,Sant Andreu De La Barca (Ceip Josep Pla),trafico,41.4508,1.9749
+08202001,Sant Celoni (Carles Damm),fondo,41.689,2.4957
+08205002,Sant Cugat Del Vallès (Parc De Sant Francesc),fondo,41.4768,2.089
+08245012,Santa Coloma De Gramenet (Balldovina),fondo,41.4474,2.2095
+08251003,Santa Margarida I Els Monjos (La Ràpita),industrial,41.3084,1.6473
+08252006,Barberà Del Vallès (Moragues - Montserrat),fondo,41.5127,2.1254
+08259002,Santa Maria De Palautordera (Martí Boada),fondo,41.6913,2.4409
+08260010,Santa Perpètua De Mogoda (Onze De Setembre),trafico,41.5267,2.1838
+08263001,Sant Vicenç Dels Horts (Ribot - Sant Miquel),fondo,41.3922,2.0098
+08263007,Sant Vicenç Dels Horts (Àlaba),industrial,41.4008,1.9996
+08279011,Terrassa (Pare Alegre),trafico,41.5561,2.0074
+08283004,Tona (Zona Esportiva),fondo,41.846,2.2176
+08298008,Vic (Estadi),fondo,41.9357,2.2386
+08301004,Viladecans (Atrium),fondo,41.3135,2.0138
+08305006,Vilafranca Del Penedès (Zona Esportiva),fondo,41.3468,1.6866
+08307012,Vilanova I La Geltrú (Pl. De Les Danses De Vilanova),trafico,41.219,1.7212
+09018002,Aranda De Duero 2,trafico,41.66556,-3.68889
+09059003,Burgos 1,trafico,42.35083,-3.67556
+09059006,Burgos 4,fondo,42.33611,-3.63611
+09059008,Burgos 6,trafico,42.3477,-3.6878
+09209001,Medina De Pomar,fondo,42.9519,-3.4753
+09219002,Miranda De Ebro 2,industrial,42.68806,-2.94056
+10037001,Cáceres,fondo,39.4838,-6.34243
+10148001,Plasencia,fondo,40.04374,-6.08481
+10182001,Monfragüe,fondo,39.84375,-5.94301
+11004006,E4:Rinconcillo,industrial,36.1617,-5.4426
+11004007,Algeciras Eps,industrial,36.13623,-5.45343
+11006001,Arcos,industrial,36.73975,-5.74372
+11008001,Los Barrios,industrial,36.17538,-5.48083
+11008003,Colegio (S1),industrial,36.18562,-5.48893
+11008006,Palmones (S5),industrial,36.1747,-5.43277
+11008008,Cortijillos,industrial,36.19048,-5.43576
+11008009,E2: Alcornocales,fondo,36.23386,-5.6635
+11012002,Avda. Marconi,trafico,36.50602,-6.26857
+11020003,Cartuja,industrial,36.66086,-6.11449
+11020004,Jerez-Chapmn,fondo,36.68855,-6.11724
+11022005,La Línea,industrial,36.15937,-5.34836
+11022007,E7:El Zabal,fondo,36.17315,-5.34194
+11026001,Prado Rey,industrial,36.79449,-5.53162
+11028001,Rio San Pedro,fondo,36.52283,-6.22517
+11031001,San Fernando,fondo,36.46059,-6.20307
+11033003,San Roque (S6),industrial,36.21204,-5.43027
+11033004,Carteya (S9),industrial,36.20879,-5.39138
+11033005,Campamento,industrial,36.17943,-5.37697
+11033006,Economato,industrial,36.1862,-5.3808
+11033007,Guadarranque,industrial,36.1821,-5.41141
+11033008,Madrevieja,industrial,36.20442,-5.40471
+11033009,Hostelería,trafico,36.20388,-5.38371
+11033010,Puente Mayorga,industrial,36.1801,-5.3825
+12005004,L'Alcora-Pm,industrial,40.06861,-0.20639
+12005005,Alcora,industrial,40.05194,-0.18972
+12009007,Almassora-C. P. Ochando,industrial,39.94528,-0.05639
+12028001,Benicassim,industrial,40.06222,0.07278
+12032001,Burriana,industrial,39.89222,-0.065
+12032005,Burriana Residencia,industrial,39.895,-0.08778
+12040008,Castelló-Penyeta,industrial,40.01278,-0.05722
+12040009,Castelló-Ermita,industrial,39.95917,-0.03611
+12040010,Castelló-Grau,industrial,39.98194,0.01056
+12040015,Castelló-Patronat D'Esports,trafico,39.98889,-0.02611
+12040016,Castelló - Itc,fondo,39.99583,-0.065
+12040020,Castello Ceip La Marina,industrial,39.9694,0.0089
+12046001,Cirat,fondo,40.05417,-0.46833
+12080007,Morella,industrial,40.63722,-0.09111
+12084003,Onda,industrial,39.96278,-0.23333
+12093004,Coratxar,industrial,40.69167,0.08472
+12099001,Sant Jordi,fondo,40.55472,0.37278
+12120001,Torre Endomenech,fondo,40.26944,-0.07889
+12124001,Vall D'Alba Pm,industrial,40.175,-0.03444
+12126003,La Vall D'Uixó,fondo,39.82361,-0.24444
+12129001,Vilafranca,fondo,40.41667,-0.24917
+12135004,Vila-Real-Pm,industrial,39.94167,-0.10583
+12140002,Viver,fondo,39.93056,-0.60333
+12141002,Zorita,fondo,40.735,-0.16944
+13034002,Ciudad Real,fondo,38.9939,-3.9378
+13053001,Manzanares,fondo,38.9957,-3.3588
+13071014,Calle Ancha,industrial,38.6893,-4.1115
+13071015,Campo De Fútbol,industrial,38.682,-4.0886
+13071016,Instituto Nº 3,industrial,38.6807,-4.1083
+13071017,Barrio 630,industrial,38.7027,-4.112
+13071018,Rampas Mecánicas,trafico,38.69,-4.1134
+13071019,Almacén Municipal,industrial,38.6791,-4.1078
+14021006,Asomadilla,fondo,37.90274,-4.77958
+14021007,Lepanto,fondo,37.89261,-4.76234
+14021009,Avda. Al-Nasir,trafico,37.8926,-4.7801
+14026002,Poblado,industrial,38.10814,-4.9268
+14047001,Obejo,industrial,38.1325,-4.8017
+14068001,Villaharta,industrial,38.13793,-4.90397
+15005011,Pastoriza-Repsol,industrial,43.3353,-8.472
+15005012,Centro Civico,industrial,43.3023,-8.506
+15005014,Sabón-Embalse,industrial,43.3223,-8.4997
+15005015,Parque Da Cega,industrial,43.34305,-8.44914
+15017002,S. Vicente De Vigo,industrial,43.2446,-8.3187
+15021001,Monte Xalo,industrial,43.2219,-8.4033
+15023004,Cee,industrial,42.9536,-9.1861
+15024001,Cerceda,industrial,43.1866,-8.4716
+15024005,Rodís,industrial,43.1478,-8.545
+15024006,Monte Xalo,industrial,43.20364,-8.41414
+15026001,Paraxón,industrial,43.17702,-8.19442
+15030001,Corlab 1,trafico,43.3671,-8.4206
+15030021,La Grela,industrial,43.3542,-8.4249
+15030027,Torre De Hércules,fondo,43.3828,-8.4092
+15030028,San Pedro (Air Liquide),industrial,43.3774,-8.4369
+15032001,Teixeiro,industrial,43.1407,-8.0331
+15034008,Dumbria,industrial,43.0089,-9.1189
+15036003,Ferrol,trafico,43.4815,-8.24312
+15036004,A Cabana,industrial,43.4916,-8.2522
+15041001,Paiosaco,industrial,43.2597,-8.555
+15051001,Penedo,industrial,43.45921,-8.24423
+15055003,Xubia (Megasa),industrial,43.5197,-8.1502
+15057999,Noia,fondo,42.72081,-8.92347
+15059002,Presa De Villagudín,industrial,43.0935,-8.4964
+15059004,Buscás,industrial,43.116,-8.3513
+15059005,Vilagudín,industrial,43.09489,-8.49019
+15070002,Magdalena (B-1),industrial,43.4539,-7.8478
+15070006,Fraga Redonda (F-2),industrial,43.4054,-7.9886
+15070010,Maciñeira,industrial,43.4454,-7.9181
+15070011,Marraxón,industrial,43.4708,-7.8398
+15078005,Campo De Fútbol,industrial,42.9092,-8.5068
+15078007,Compostela,fondo,42.876,-8.5591
+15078008,San Caetano,trafico,42.8878,-8.5311
+16078001,Cuenca,fondo,40.0619,-2.1297
+17001002,Agullana (Dipòsits D'Aigua),fondo,42.392,2.8421
+17013001,Begur (Centre D'Estudis Del Mar),fondo,41.9587,3.2129
+17032999,Cabo De Creus,fondo,42.31917,3.31556
+17079003,Girona (Escola De Música),trafico,41.9764,2.8165
+17125001,Pardines (Ajuntament),fondo,42.3121,2.213
+17184001,Santa Pau (Can Jordà),fondo,42.1433,2.5102
+18021001,Ciudad Deportiva,fondo,37.1356,-3.6193
+18087007,Granada - Norte,trafico,37.1961,-3.61266
+18087010,Palacio Congresos,fondo,37.16568,-3.6001
+18140001,Motril,fondo,36.74312,-3.5173
+18189999,Víznar,fondo,37.23694,-3.55056
+19046001,Azuqueca De Henares,fondo,40.571,-3.2646
+19046002,Azuqueca - Ies,fondo,40.5684,-3.2702
+19061999,Campisábalos,fondo,41.27417,-3.1425
+19130001,Guadalajara,fondo,40.6298,-3.1716
+20009001,Andoain,trafico,43.2213,-2.02328
+20016001,Pagoeta,fondo,43.25056,-2.155
+20018001,Azpeitia,trafico,43.179,-2.2656
+20019001,Beasain,trafico,43.04811,-2.19138
+20036001,Jaizkibel,fondo,43.34289,-1.85943
+20040001,Hernani,trafico,43.2675,-1.9777
+20055001,Arrasate,trafico,43.0642,-2.4904
+20069002,Ategorrieta,trafico,43.322,-1.9607
+20069004,Puyo,fondo,43.30278,-1.98444
+20069005,Avenida Tolosa,trafico,43.3094,-2.0109
+20069006,Easo,trafico,43.31217,-1.98083
+20069007,Zubieta,fondo,43.27209,-2.03131
+20071001,Tolosa,trafico,43.1308,-2.078
+20073001,Usurbil,industrial,43.27379,-2.05051
+20080001,Zumarraga,fondo,43.12518,-2.31811
+20902001,Lasarte-Oria,fondo,43.26874,-2.01913
+21005002,Matalascañas,fondo,37.0161,-6.57042
+21005999,Doñana,fondo,37.05194,-6.555
+21041008,La Orden,industrial,37.27964,-6.93807
+21041010,Los Rosales,industrial,37.2602,-6.9255
+21041012,Romeralejo,industrial,37.26725,-6.91905
+21041015,Marismas Del Titán,industrial,37.25258,-6.94219
+21041016,Pozo Dulce,trafico,37.25336,-6.93514
+21041017,Campus Del Carmen,industrial,37.27168,-6.92529
+21050001,Moguer,industrial,37.28156,-6.83384
+21050002,El Arenosillo,fondo,37.1041,-6.7341
+21050003,Mazagon,industrial,37.13379,-6.80745
+21053003,Niebla,industrial,37.3613,-6.6769
+21055004,La Rábida,industrial,37.19977,-6.92027
+21055005,Palos,industrial,37.21925,-6.88858
+21055007,Torrearenilla,industrial,37.19033,-6.90453
+21060002,Punta Umbría,industrial,37.18568,-6.96414
+21064002,San Juán Del Puerto,industrial,37.3154,-6.84463
+22125001,Huesca,trafico,42.13611,-0.40389
+22158002,Monzón Centro,fondo,41.91614,0.1911
+22190001,Torrelisa,fondo,42.4578,0.1819
+23010002,Bailén,industrial,38.09293,-3.78392
+23050003,Ronda Del Valle,fondo,37.78255,-3.78157
+23050004,Las Fuentezuelas,fondo,37.78444,-3.81032
+23097001,Villanueva Del Arzobispo,industrial,38.1744,-3.01022
+24025001,Lario,fondo,43.0414,-5.0897
+24038001,Carracedelo,industrial,42.5586,-6.7256
+24064001,Cubillos Del Sil-Fese,industrial,42.61797,-6.56827
+24089006,Barrio Pinilla,trafico,42.6039,-5.5872
+24089010,León 4,fondo,42.5753,-5.5664
+24115015,Ponferrada 4,industrial,42.54278,-6.58472
+24115017,Ponferrada 6,trafico,42.5507,-6.6036
+24134006,La Robla,industrial,42.8028,-5.6236
+24181001,Valderas,fondo,42.0797,-5.4489
+25051001,Bellver De Cerdanya (Ceip Mare De Déu De Talló),fondo,42.3683,1.7768
+25051002,Bellver De Cerdanya (El Talló),fondo,42.3629,1.7797
+25119002,Juneda (Pla Del Molí),fondo,41.5441,0.8299
+25120001,Lleida (Irurita - Pius Xii),trafico,41.6158,0.6157
+25172001,Ponts (Ponent),fondo,41.9066,1.193
+25196001,Montsec (Oam),fondo,42.0513,0.7296
+25209001,Sort (Escola De Caiac),fondo,42.4054,1.13
+25224999,Els Torms,fondo,41.39333,0.73417
+26011001,Alfaro,industrial,42.176,-1.744
+26019001,Arrúbal,industrial,42.44,-2.239
+26066001,Galilea,industrial,42.341,-2.232
+26089001,La Cigüeña,fondo,42.464,-2.428
+26117001,Pradejón,industrial,42.34,-2.059
+27013002,Rio Cobo,industrial,43.6844,-7.4319
+27025015,Xove,industrial,43.68627,-7.50778
+27028005,Lugo-Fingoy,trafico,42.9979,-7.5509
+27028006,Cuíña,industrial,42.9573,-7.5047
+27033001,Louseiras (B-2),industrial,43.5329,-7.7377
+27038004,Sur,industrial,42.71528,-7.44944
+27057001,Est-Ou,industrial,42.7172,-7.4456
+27057002,Sur,industrial,42.71528,-7.44944
+27058999,O Saviñao,fondo,42.63472,-7.70458
+27065004,Mourence (C-9),industrial,43.313,-7.6937
+27902001,Burela,fondo,43.6694,-7.3789
+27902002,Escola De Música,fondo,43.6591,-7.3632
+28005002,Alcalá De Henares,trafico,40.47933,-3.37795
+28006004,Alcobendas,trafico,40.54035,-3.64525
+28007004,Alcorcón,fondo,40.3419,-3.8337
+28009001,Algete,fondo,40.5997,-3.5033
+28013002,Aranjuez,fondo,40.03327,-3.5914
+28014002,Arganda Del Rey,industrial,40.30069,-3.45883
+28016001,El Atazar,fondo,40.909,-3.4679
+28045002,Colmenar Viejo,trafico,40.6646,-3.7739
+28047002,Collado Villalba,trafico,40.6339,-4.01425
+28049003,Coslada,trafico,40.4306,-3.5424
+28058004,Fuenlabrada,industrial,40.28151,-3.80095
+28065014,Getafe,trafico,40.31452,-3.71687
+28067001,Guadalix De La Sierra,fondo,40.78063,-3.70215
+28074007,Leganés,trafico,40.3397,-3.7545
+28079004,Plaza De España,trafico,40.42417,-3.71222
+28079008,Escuelas Aguirre,trafico,40.42167,-3.68222
+28079011,Ramón Y Cajal,trafico,40.45167,-3.67722
+28079016,Arturo Soria,fondo,40.44,-3.63917
+28079017,Villaverde,fondo,40.34694,-3.705
+28079018,Farolillo,fondo,40.39472,-3.73194
+28079024,Casa De Campo,fondo,40.42,-3.74917
+28079027,Barajas - Pueblo,fondo,40.47472,-3.575
+28079035,Plaza Del Carmen,fondo,40.41917,-3.70333
+28079036,Moratalaz,trafico,40.40806,-3.64528
+28079038,Cuatro Caminos-Pablo Iglesias,trafico,40.44528,-3.70639
+28079039,Barrio Del Pilar,trafico,40.47833,-3.71139
+28079040,Puente De Vallecas,fondo,40.38806,-3.65139
+28079047,Mendez Alvaro,fondo,40.39806,-3.68667
+28079048,Castellana,trafico,40.43972,-3.69028
+28079049,Retiro,fondo,40.40972,-3.68556
+28079050,Plaza Castilla-Canal,trafico,40.46583,-3.68833
+28079054,Ensanche De Vallecas,fondo,40.37278,-3.61194
+28079055,Urbanizacion Embajada,fondo,40.4625,-3.58056
+28079056,Plaza Elíptica,trafico,40.3847,-3.7186
+28079057,Sanchinarro,fondo,40.49417,-3.66028
+28079058,El Pardo,fondo,40.51806,-3.77444
+28079059,Juan Carlos I,fondo,40.465,-3.60889
+28079060,Tres Olivos,fondo,40.50056,-3.68972
+28080003,Majadahonda,fondo,40.4461,-3.8689
+28092005,Móstoles,fondo,40.3242,-3.87677
+28102001,Orusco De Tajuña,fondo,40.2876,-3.2211
+28106001,Parla,trafico,40.23356,-3.7694
+28115003,Pozuelo De Alarcón,trafico,40.4491,-3.8037
+28120001,Puerto De Cotos,fondo,40.8251,-3.9612
+28123002,Rivas-Vaciamadrid,fondo,40.3597,-3.5429
+28127004,Las Rozas,trafico,40.5014,-3.8862
+28133002,San Martin De Valdeiglesias,fondo,40.3677,-4.3981
+28134002,San Sebastian De Los Reyes,fondo,40.56067,-3.62562
+28148004,Torrejon De Ardoz,fondo,40.4495,-3.4776
+28161001,Valdemoro,fondo,40.18524,-3.68027
+28171001,Villa Del Prado,fondo,40.2479,-4.2752
+28180001,Villarejo De Salvanes,trafico,40.1672,-3.2766
+29032001,Campillos,fondo,36.9623,-4.84483
+29067005,El Atabal,fondo,36.72956,-4.46553
+29067006,Carranque,fondo,36.71964,-4.4475
+29067007,Campanillas Cifa,industrial,36.72785,-4.56095
+29067008,Avenida Juan Xxiii,trafico,36.7073,-4.446
+29067009,Málaga-Este,fondo,36.7261,-4.35573
+29069002,Marbella Arco,trafico,36.511,-4.863
+30005002,Alcantarilla,industrial,37.9745,-1.2321
+30015001,Caravaca,fondo,38.1147,-1.8687
+30016001,Alumbres,industrial,37.60203,-0.91436
+30016018,La Aljorra,industrial,37.6925,-1.0659
+30016020,Mompean,fondo,37.6018,-0.9762
+30016021,Valle De Escombreras,industrial,37.5744,-0.92654
+30022002,Jumilla,fondo,38.4717,-1.3285
+30024002,Lorca,fondo,37.6878,-1.7028
+30027002,Molina De Segura,trafico,38.05737,-1.20481
+30030007,San Basilio,trafico,37.9923,-1.1459
+30030015,Ronda Sur,trafico,37.9701,-1.1277
+31010001,Altsasu,fondo,42.898,-2.173
+31107001,Funes,industrial,42.307,-1.81
+31149002,Leitza,fondo,43.082,-1.913
+31191001,Olite,fondo,42.49,-1.656
+31201012,Pamplona - Iturrama,fondo,42.806,-1.653
+31201013,Plaza De La Cruz,trafico,42.81222,-1.64
+31201014,Pamplona - Rochapea,fondo,42.826,-1.651
+31201015,Pamplona - Milagrosa,trafico,42.807,-1.644
+31201016,Pamplona - Upna,fondo,42.792,-1.63
+31216001,Sangüesa,industrial,42.579,-1.284
+31232002,Tudela - Canraso,industrial,42.074,-1.628
+31232003,Tudela - Centro,fondo,42.06,-1.601
+32032001,Xinzo De Limia,trafico,42.0607,-7.7299
+32039001,Laza,fondo,42.0616,-7.4089
+32054004,Gomez Franqueira,trafico,42.353,-7.8779
+33004020,Llaranes,industrial,43.5503,-5.8989
+33004021,Llanoponte,trafico,43.5512,-5.9197
+33004048,Matadero,industrial,43.5792,-5.9273
+33004049,Plaza De La Guitarra,trafico,43.5589,-5.9275
+33004052,Salinas,fondo,43.5705,-5.9583
+33004100,Jardín De Cantos,fondo,43.568,-5.9244
+33011001,Cangas Del Narcea,fondo,43.1788,-6.5527
+33024023,Hermanos Felgueroso,trafico,43.5352,-5.6583
+33024024,Argentina,trafico,43.5388,-5.6989
+33024025,Constitución,trafico,43.5299,-5.6735
+33024027,Avenida De Castilla,trafico,43.5378,-5.6461
+33024031,Montevil,fondo,43.5166,-5.6707
+33024032,Santa Bárbara,fondo,43.5229,-5.6895
+33024099,El Lauredal,industrial,43.5427,-5.7093
+33031029,Meriñán,industrial,43.3069,-5.7057
+33031030,La Felguera,industrial,43.3067,-5.6897
+33031032,Sama I,fondo,43.2941,-5.6796
+33036999,Niembro,fondo,43.43917,-4.84972
+33037012,Jardines De Juan Xxiii,trafico,43.2561,-5.7759
+33044029,Plaza De Toros,trafico,43.3583,-5.8664
+33044030,Palacio De Deportes,trafico,43.3665,-5.833
+33044032,Purificación Tomás,fondo,43.3727,-5.8728
+33044033,Trubia Piscinas,industrial,43.3457,-5.9697
+33060003,Blimea,fondo,43.2757,-5.596
+33066004,Lugones Instituto,industrial,43.4015,-5.8028
+33068001,Somiedo,fondo,43.0696,-6.1926
+34023003,Cementos Portland 1,industrial,41.93278,-4.47
+34023004,Cementos Portland 2,industrial,41.94806,-4.46583
+34080004,Guardo,industrial,42.79528,-4.84083
+34120008,Palencia 3,trafico,42.0194,-4.5383
+34214001,Villalba De Guardo,industrial,42.70361,-4.82722
+34225001,Renault 4,industrial,41.9614,-4.4944
+35002001,Agüimes,industrial,27.89764,-15.44503
+35002003,Observatorio Temisas,fondo,27.8998,-15.50793
+35004001,Arrecife,industrial,28.97699,-13.54758
+35004002,Ciudad Deportiva-Arrecife,fondo,28.96787,-13.55586
+35006001,Polideportivo Afonso-Arucas,fondo,28.11127,-15.52092
+35016010,Jinámar Iii Fase,industrial,28.03512,-15.41631
+35016011,Néstor Álamo,industrial,28.03156,-15.40914
+35016012,Mercado Central,trafico,28.13373,-15.43282
+35016014,San Nicolás,fondo,28.1033,-15.4228
+35016015,La Isleta,industrial,28.15106,-15.42905
+35017001,Centro De Arte Juan Ismael,industrial,28.50026,-13.8524
+35017002,Parque De La Piedra,industrial,28.50276,-13.8537
+35017003,Casa Palacio-Puerto Del Rosario,fondo,28.49838,-13.86083
+35017004,Tefía-Puerto Del Rosario,fondo,28.52722,-14.00444
+35017005,El Charco-Pto Del Rosario,industrial,28.50616,-13.84898
+35017006,Edificio Polivalente-Portátil 5,industrial,28.502,-13.848
+35019001,San Agustín,trafico,27.7726,-15.54188
+35019002,Playa Del Inglés,trafico,27.76365,-15.56385
+35019004,Castillo Del Romeral,industrial,27.80128,-15.46116
+35022002,Camping Temisas-Sta Lucía De T.,fondo,27.89833,-15.48833
+35022003,Itc,industrial,27.8155,-15.4276
+35024001,Costa Teguise,industrial,28.99031,-13.51655
+35024002,Las Caletas-Teguise,trafico,28.98287,-13.51403
+35026001,Pedro Lezcano,industrial,28.02985,-15.41609
+35026003,Parque De San Juan-Telde,fondo,28.00365,-15.41185
+35026004,La Loma-Telde,industrial,28.02632,-15.41466
+36024001,Lalín,fondo,42.6563,-8.1071
+36038008,Areeiro,industrial,42.4047,-8.6703
+36038010,Campolongo,trafico,42.42593,-8.644
+36041001,Campelo,industrial,42.4275,-8.6769
+36042001,Ponteareas,fondo,42.1814,-8.5239
+36057019,Arenal,trafico,42.219,-8.7421
+36057021,Estacion 1 (Este),industrial,42.21028,-8.73694
+36057022,Estacion 2 (Oeste),industrial,42.2029,-8.747
+36057026,Lope De Vega,trafico,42.2224,-8.7111
+37177001,El Maillo,fondo,40.56972,-6.22389
+37274010,Salamanca 5,trafico,40.9792,-5.6653
+37274011,Salamanca 6,fondo,40.96083,-5.63972
+38004001,La Hidalga-Arafo,fondo,28.33722,-16.39972
+38005001,San Miguel De Tajao,industrial,28.11137,-16.47163
+38006001,Galletas,fondo,28.00774,-16.65591
+38006002,Buzanada,fondo,28.07255,-16.65302
+38006003,El Río,industrial,28.14509,-16.52369
+38008001,La Grama-Breña Alta,industrial,28.66771,-17.77555
+38009001,San Antonio-Breña Baja,fondo,28.6454,-17.77155
+38011004,Caletilla,industrial,28.37671,-16.36193
+38011005,Igueste,industrial,28.38054,-16.37199
+38011006,Barranco Hondo,industrial,28.39341,-16.3581
+38011007,Depósito La Guancha-Candelaria,industrial,28.38016,-16.36833
+38017001,Médano,industrial,28.04733,-16.53605
+38017002,San Isidro,industrial,28.08001,-16.55986
+38017003,Granadilla,industrial,28.11249,-16.57758
+38031001,Balsa De Zamora-Los Realejos,fondo,28.3831,-16.57067
+38033001,Las Balsas-S.Andrés Y Sauces,fondo,28.8051,-17.78255
+38036001,Residencia Escolar-Ss Gomera,fondo,28.09905,-17.12051
+38036002,Las Galanas -Ss Gomera,industrial,28.09012,-17.1181
+38036004,Centro De Visitantes,industrial,28.0892,-17.1126
+38037001,El Pilar-Sta Cruz De La Palma,industrial,28.68598,-17.76459
+38038010,Tome Cano,industrial,28.4616,-16.2623
+38038012,Casa Cuna,industrial,28.45102,-16.27769
+38038021,Vuelta Los Pájaros-Sta Cruz De Tf,industrial,28.46179,-16.27662
+38038022,Depósito Tristán-Sta Cruz De Tf,fondo,28.45816,-16.27878
+38038023,Piscina Municipal-Sta Cruz De Tf,industrial,28.45795,-16.26333
+38038024,Tena Artigas-Sta Cruz De Tenerife,fondo,28.45538,-16.27675
+38038025,García Escámez-Sta Cruz De Tf,industrial,28.45666,-16.27184
+38038026,Parque La Granja-Sta Cruz De Tf,industrial,28.46301,-16.26488
+38038027,Tio Pino-Sta Cruz De Tenerife,industrial,28.45931,-16.27021
+38038034,Bomberos-Portatil 3,industrial,28.4583,-16.2609
+38038035,Agencia Tributaria-Portatil 2,trafico,28.4631,-16.2484
+38048001,Echedo-Valverde,fondo,27.83177,-17.92167
+39008001,Estación Del Mediterraneo,industrial,43.40444,-3.84194
+39016003,Parque De Cross,industrial,43.42083,-3.84111
+39020001,Castro Urdiales,fondo,43.3825,-3.22056
+39025001,Los Corrales De Buelna,fondo,43.26444,-4.06278
+39059001,Reinosa,fondo,43.01194,-4.13556
+39075005,Tetuán,fondo,43.46778,-3.79028
+39075006,Santander Centro,trafico,43.46056,-3.80861
+39086001,Los Tojos,fondo,43.15333,-4.25306
+39087003,Zapatón,fondo,43.34639,-4.06417
+39087004,Barreda,trafico,43.3675,-4.04278
+39087005,Escuela De Minas,fondo,43.35583,-4.06361
+40194002,Segovia 2,trafico,40.95556,-4.11056
+41004006,Alcalá De Guadaira,fondo,37.34246,-5.83372
+41004007,La Liebre 2,industrial,37.35944,-5.86911
+41038001,Dos Hermanas,fondo,37.28449,-5.91384
+41049001,Cobre Las Cruces,industrial,37.55502,-6.03616
+41059001,Aljarafe,fondo,37.34075,-6.04246
+41088001,Sierra Norte,fondo,37.99435,-5.66687
+41091009,Torneo,trafico,37.39452,-6.0031
+41091010,La Ranilla,trafico,37.38425,-5.95962
+41091015,Santa Clara,fondo,37.39831,-5.95165
+41091016,Principes,fondo,37.37525,-6.00558
+41091017,San Jerónimo,industrial,37.42986,-5.98039
+41091018,Bermejales,fondo,37.34719,-5.97963
+41091019,Centro,fondo,37.38808,-5.99149
+42124001,Muriel De La Fuente,fondo,41.72361,-2.85694
+42173001,Soria,trafico,41.7667,-2.4667
+43004005,Alcanar (Llar De Jubilats),industrial,40.5528,0.53
+43005002,Alcover (Mestral),industrial,41.2784,1.1799
+43013002,L'Ametlla De Mar (Deixalleria),fondo,40.9027,0.8098
+43014001,Amposta (Sant Domènec - Itàlia),fondo,40.7067,0.5817
+43044003,La Sénia (Repetidor),fondo,40.643,0.2884
+43047001,Constantí (Gaudí),industrial,41.1549,1.2177
+43064001,Gandesa (Creu Roja),fondo,41.0582,0.4397
+43070001,Els Guiamets (Camp De Futbol),fondo,41.1007,0.7551
+43103001,Perafort (Puigdelfí),industrial,41.1936,1.2367
+43123005,Reus (El Tallapedra),trafico,41.1508,1.1202
+43148001,Tarragona (Sant Salvador),trafico,41.1595,1.2397
+43148003,Tarragona (Bonavista),industrial,41.1159,1.192
+43148022,Tarragona (Universitat Laboral),industrial,41.1037,1.2008
+43148028,Tarragona (Parc De La Ciutat),fondo,41.1174,1.2416
+43162001,Vandellòs I L'Hospitalet De L'Infant (Els Dedalts),fondo,41.0082,0.8311
+43162002,Vandellòs I L'Hospitalet De L'Infant (Viver),industrial,41.0095,0.9129
+43162005,Vandellòs I L'Hospitalet De L'Infant (Barranc Del Terme),industrial,40.9396,0.8313
+43171001,Vila-Seca (Renfe),fondo,41.112090852,1.151824406
+43171002,Vila-Seca (Ies Vila-Seca),fondo,41.1024,1.1496
+44051002,Monagrega,fondo,40.94667,-0.29083
+44067001,Castelnou,industrial,41.22528,-0.36472
+44077001,La Cerollera,industrial,40.84194,-0.0575
+44216001,Teruel,fondo,40.33639,-1.10667
+45081004,Estación De La Sagra (Illescas),fondo,40.1192,-3.8328
+45153999,San Pablo De Los Montes,fondo,39.54633,-4.35042
+45165003,Talavera De La Reina,fondo,39.9586,-4.8457
+45165004,Talavera De La Reina - Pío Xii,trafico,39.9638,-4.8257
+45168002,Toledo2,fondo,39.8681,-4.0208
+45200001,Los Yébenes,fondo,39.5769,-3.8652
+46010001,Albalat Dels Tarongers,industrial,39.70528,-0.33667
+46017002,Alzira,fondo,39.15,-0.45778
+46028001,Algar De Palància,fondo,39.78222,-0.35917
+46062001,Beniganim,fondo,38.93472,-0.44139
+46077006,Buñol Cemex,industrial,39.42722,-0.78389
+46078004,Burjassot - Facultats,trafico,39.50944,-0.41778
+46095001,Caudete De Las Fuentes,fondo,39.55861,-1.28139
+46099001,Cortes De Pallás,fondo,39.26083,-0.93444
+46102002,Quart De Poblet,trafico,39.48111,-0.44722
+46131002,Gandía,trafico,38.96667,-0.19
+46184002,Ontinyent,fondo,38.78806,-0.69722
+46190005,Paterna-Ceam,fondo,39.55139,-0.46083
+46220003,Sagunt Port,trafico,39.66722,-0.23472
+46220009,Sagunt-Nord,fondo,39.68472,-0.27889
+46220010,Sagunt Cea,industrial,39.63417,-0.26583
+46242001,Torrebaja,fondo,40.09944,-1.25389
+46244003,Torrent-El Vedat,fondo,39.42528,-0.4825
+46250030,València-Pista De Silla,trafico,39.45611,-0.37583
+46250043,València-Vivers,fondo,39.47806,-0.36833
+46250046,València-Politècnic,fondo,39.4803,-0.3364
+46250047,València - Avd. Francia,trafico,39.4575,-0.34278
+46250048,València - Molí Del Sol,trafico,39.4811,-0.4083
+46250050,València - Bulevard Sud,trafico,39.45028,-0.39639
+46250054,València-Centre,trafico,39.47072,-0.37648
+46250055,València Olivereta,trafico,39.46922,-0.40605
+46256001,Vilamarxant,fondo,39.56472,-0.62556
+46258001,Villar Del Arzobispo,fondo,39.70806,-0.83194
+46263999,Zarra,fondo,39.08278,-1.10083
+47085003,Medina Del Campo,industrial,41.31639,-4.90917
+47186022,Renault 1,industrial,41.6,-4.7325
+47186025,Energyworks-Va 1,industrial,41.66639,-4.715
+47186026,Energyworks-Va 2,industrial,41.68333,-4.74111
+47186027,Arco De Ladrillo Ii,trafico,41.6456,-4.7303
+47186029,Vega Sicilia,trafico,41.6206,-4.7467
+47186030,Puente Regueral,industrial,41.6561,-4.7339
+47186031,La Rubia Ii,trafico,41.63,-4.74056
+47186032,Valladolid Sur,trafico,41.6142,-4.7722
+48002001,Abanto,industrial,43.32052,-3.07414
+48002002,Las Carreras,industrial,43.31962,-3.0974
+48003001,Zelaieta,fondo,43.21901,-2.73453
+48013006,Barakaldo,fondo,43.2984,-2.9871
+48013007,Castrejana,industrial,43.25811,-2.97344
+48015002,Basauri,industrial,43.2411,-2.8837
+48020003,Parque Europa,fondo,43.2549,-2.9023
+48020006,Dirección De Salud,trafico,43.25883,-2.94565
+48020062,Mazarredo,trafico,43.2675,-2.9352
+48020066,Arraiz,fondo,43.24558,-2.96048
+48027001,Durango,industrial,43.16832,-2.63794
+48044006,Algorta,fondo,43.3621,-3.0228
+48059001,Urkiola,fondo,43.10049,-2.65088
+48068001,Mundaka,fondo,43.40592,-2.70318
+48071002,Muskiz,industrial,43.32074,-3.11272
+48071004,San Julian,industrial,43.33275,-3.11298
+48082003,Serantes,fondo,43.33446,-3.06297
+48082004,Santurce,fondo,43.33306,-3.04256
+48084008,Sestao,trafico,43.30776,-2.99596
+48096001,Zalla,fondo,43.21291,-3.1344
+48902006,Erandio,trafico,43.30268,-2.97724
+48904002,Sangroniz,trafico,43.29846,-2.93038
+48913001,Zierbana,fondo,43.35307,-3.08099
+49149999,Peñausende,fondo,41.23889,-5.89742
+49275002,Zamora 2,trafico,41.50972,-5.74639
+50008001,Alagón,trafico,41.7628,-1.1433
+50059001,Bujaraloz,fondo,41.5056,-0.1519
+50067001,Calatayud,fondo,41.35457,-1.65257
+50101001,Escatrón,industrial,41.28693,-0.32689
+50297026,El Picarral,trafico,41.67028,-0.87111
+50297029,Roger De Flor,trafico,41.6514,-0.9161
+50297032,Jaime Ferrán,industrial,41.67417,-0.86417
+50297036,Renovales,fondo,41.63528,-0.89361
+50297037,Las Fuentes,trafico,41.64222,-0.86194
+50297038,Centro,trafico,41.64833,-0.88389
+50297039,Avenida Soria,trafico,41.65917,-0.9068
+50297040,Actur,fondo,41.6752,-0.8869
+51001001,Puerto España,fondo,35.893,-5.3147
+52001001,Ssoo,trafico,35.27306,-2.94083
+52001002,Etap,fondo,35.3097,-2.9569
