@@ -19,6 +19,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import spain
 from articles import ARTICLES
 
 TZ = ZoneInfo("Europe/Berlin")
@@ -124,19 +125,23 @@ def load_gt():
     return {c["city"]: c["forecast"] for c in d["content"]}, d.get("last_update")
 
 
+AIR_FRESH, AIR_KEEP = timedelta(hours=6), timedelta(days=4)   # older than 6 h is not "now"; after 4 days the station counts as closed
+MIN_CITIES = 150   # normal: about 300. Fewer means a data service is down: keep the site that is online
+
+
 def load_air():
     now = datetime.now(TZ)
     url = ("https://luftdaten.umweltbundesamt.de/api/air-data/v3/airquality/json"
-           f"?date_from={(now - timedelta(days=1)).date()}&date_to={now.date()}&time_from=1&time_to=24&lang=de")
+           f"?date_from={(now - timedelta(days=4)).date()}&date_to={now.date()}&time_from=1&time_to=24&lang=de")
     latest = {}
     for sid, hours in get_json(url).get("data", {}).items():
         if not hours:
             continue
         rec = hours[sorted(hours)[-1]]
         end = datetime.fromisoformat(rec[0]).replace(tzinfo=TZ)
-        if now - end > timedelta(hours=6):   # stale: do not present as "jetzt"
+        if now - end > AIR_KEEP:
             continue
-        latest[int(sid)] = {"time": rec[0], "index": rec[1], "incomplete": bool(rec[2]),
+        latest[int(sid)] = {"stale": now - end > AIR_FRESH, "time": rec[0], "index": rec[1], "incomplete": bool(rec[2]),
                             "parts": [(AIR_COMPONENTS[c[0]], c[1], c[2]) for c in rec[3:] if c[0] in AIR_COMPONENTS]}
     return latest
 
@@ -179,12 +184,12 @@ FOOTER = """<footer><p>Quellen: <a href="https://opendata.dwd.de/climate_environ
 Keine medizinische Beratung. Diese Website verwendet selbst kein Besuchertracking und setzt keine Cookies. Beim Hosting können technisch erforderliche Verbindungsdaten verarbeitet werden.</p></footer>"""
 
 
-def page(title, description, path, body):
+def page(title, description, path, body, lang="de", footer=None):
     canonical = f'<link rel="canonical" href="{SITE_URL}{path}">' if SITE_URL else ""
-    return (f'<!doctype html><html lang="de"><head><meta charset="utf-8">'
+    return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title>'
             f'<meta name="description" content="{html.escape(description)}">{canonical}<style>{CSS}</style></head>'
-            f'<body><main>{body}{FOOTER}</main></body></html>')
+            f'<body><main>{body}{footer or FOOTER}</main></body></html>')
 
 
 def bio_cell(values):
@@ -266,6 +271,8 @@ def summary(name, pol, air, now, bio=None, uv=None, gt=None):
 
 def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None, gt=None):
     name = city["name"]
+    old = [x for x in air if x[1]["stale"]]
+    air = [x for x in air if not x[1]["stale"]]
     days = [now.date() + timedelta(days=i) for i in range(3)]
     head = "".join(f"<th>{['Heute', 'Morgen', 'Übermorgen'][i]}<br><small>{WD[d.weekday()]} {d:%d.%m.}</small></th>"
                    for i, d in enumerate(days))
@@ -305,6 +312,13 @@ def city_page(city, pol, pollen_updated, air, now, bio=None, uv=None, gt=None):
                     f'{" (noch nicht alle Werte gemeldet)" if a["incomplete"] else ""}</p><ul class="parts">{parts}</ul>'
                     f'<p class="meta">Umweltbundesamt, Luftqualitätsindex (fünf Stufen von „sehr gut“ bis „sehr schlecht“). '
                     f'Die Gesamtstufe richtet sich nach dem schlechtesten gemessenen Stoff.</p></section>')
+    elif old:   # the agency delivers nothing new: say so, never call old values "jetzt"
+        s, a = max(old, key=lambda x: x[1]["time"])
+        t = a["time"]
+        parts = "".join(f'<li><span>{html.escape(n)}</span><span>{v} µg/m³</span><span></span></li>' for n, v, _ in a["parts"])
+        body.append(f'<section><h2>Luftqualität: derzeit keine aktuellen Werte</h2><p>Das Umweltbundesamt hat für {html.escape(name)} seit Stunden keine neuen '
+                    f'Messwerte veröffentlicht. Zuletzt gemeldet: Station {html.escape(s["name"])}, Stunde bis {t[11:16]} Uhr am {t[8:10]}.{t[5:7]}.</p>'
+                    f'<ul class="parts">{parts}</ul><p class="meta">Sobald neue Werte vorliegen, erscheinen sie hier automatisch.</p></section>')
     if len(air) > 1:   # several stations: show the difference between busy roads and quieter areas
         rows = "".join(f'<tr><th scope="row">{html.escape(s["name"])}</th><td>{html.escape(STATION_KIND.get(s.get("type"), "Messstation"))}</td>'
                        f'<td><span class="lvl a{a["index"]}">{air_class(a["index"])}</span></td>'
@@ -414,6 +428,9 @@ def main():
         (OUT / c["slug"] / "index.html").write_text(city_page(c, pol, pollen_updated, st_air, now, bio, uv, gt), encoding="utf-8")
         built.append(c)
 
+    if len(built) < MIN_CITIES:   # exit code 1 = Cloudflare keeps the last good version online
+        print(f"error: only {len(built)} city pages, not publishing", file=sys.stderr)
+        return 1
     by_state = {}
     for c in built:
         by_state.setdefault(c["state_name"], []).append(c)
@@ -426,7 +443,7 @@ def main():
              f'<h2 style="margin-top:24px">Orte nach Bundesland</h2>{lists}'
              + '<section><h2>Hintergrund</h2><ul>'
              + "".join(f'<li><a href="{BASE}/{s}/">{html.escape(t)}</a></li>' for s, (t, _, _) in ARTICLES.items())
-             + '</ul></section>')
+             + f'</ul></section><p class="meta"><a href="{BASE}/es/" lang="es">Calidad del aire y polen en España</a></p>')
     (OUT / "index.html").write_text(page(f"Pollenflug heute: Vorhersage für ganz Deutschland | {SITE_NAME}",
                                          "Pollenflug heute, morgen und übermorgen für alle Regionen Deutschlands (Deutscher Wetterdienst), "
                                          "dazu aktuelle Luftqualität für Ihren Ort. Amtliche Daten, automatisch aktualisiert.", "/", index),
@@ -440,6 +457,12 @@ def main():
     for slug, (a_title, a_desc, a_body) in ARTICLES.items():   # hand-written explainer pages
         (OUT / slug).mkdir()
         (OUT / slug / "index.html").write_text(page(a_title, a_desc, f"/{slug}/", a_body.replace("{base}", BASE)), encoding="utf-8")
+    try:   # the Spanish section must never cost the German pages
+        es_paths = spain.build(ROOT, OUT, now, BASE, page, UA)
+    except Exception as e:
+        print(f"warning: no Spanish section ({type(e).__name__}: {e})", file=sys.stderr)
+        shutil.rmtree(OUT / "es", ignore_errors=True)
+        es_paths = []
     static = ROOT / "static"   # e.g. the Google Search Console verification file
     if static.exists():
         for f in static.iterdir():
@@ -448,7 +471,7 @@ def main():
     if "pole-luft.pages.dev" in os.environ.get("CF_PAGES_URL", ""):   # old project: send everybody to the new address
         (OUT / "_redirects").write_text(f"/* {SITE_URL}/:splat 301\n", encoding="utf-8")
     if SITE_URL:
-        urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built] + [f"{SITE_URL}/{s}/" for s in ARTICLES]
+        urls = [f"{SITE_URL}/"] + [f"{SITE_URL}/{c['slug']}/" for c in built] + [f"{SITE_URL}/{s}/" for s in ARTICLES] + [SITE_URL + p for p in es_paths]
         (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                          + "".join(f"<url><loc>{u}</loc><lastmod>{now.isoformat(timespec='minutes')}</lastmod></url>" for u in urls)
                                          + "</urlset>", encoding="utf-8")
@@ -457,7 +480,7 @@ def main():
     n_bio = sum(1 for c in built if c["extras"][0])
     n_uv = sum(1 for c in built if c["extras"][1])
     n_gt = sum(1 for c in built if c["extras"][2])
-    print(f"ok: {len(built)} city pages ({with_pollen} with pollen, {n_bio} with Biowetter, {n_uv} with UV, {n_gt} with heat/cold), {len(air)} stations with current air data, pollen {pollen_updated}")
+    print(f"ok: {len(built)} city pages ({with_pollen} with pollen, {n_bio} with Biowetter, {n_uv} with UV, {n_gt} with heat/cold), {sum(not a['stale'] for a in air.values())} of {len(air)} stations with current air data, pollen {pollen_updated}")
     return 0
 
 
