@@ -32,11 +32,16 @@ jobs:
       - name: Save yesterday's measured air quality (UBA, all stations, one small CSV)
         if: always()
         run: python3 tools/archive_uba.py
+      - name: Python with a ready-made pyarrow package (the runner's own Python can be too new)
+        if: always()
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Save measured air and pollen of Spain (EEA, Madrid region, Basque Country)
         if: always()
         run: |
-          python3 -m pip install -q --user --break-system-packages pyarrow==21.0.0
-          python3 tools/archive_es.py
+          python -m pip install -q --only-binary :all: pyarrow==21.0.0
+          python tools/archive_es.py
       - name: Commit
         if: always()
         run: |
