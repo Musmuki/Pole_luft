@@ -1,7 +1,7 @@
 name: Archive public air and pollen data (Germany, Spain)
 
 # Once a day, save the four public DWD health forecast files (pollen, Biowetter, thermal index, UV) and
-# yesterday's measured air quality of all UBA stations (one small CSV) into archive/dwd and archive/uba.
+# measured air quality of all UBA stations (yesterday and gaps of the last 14 days, one small CSV per day) into archive/dwd and archive/uba.
 # Also the measured air and pollen of Spain (archive/es, read by the EARTH phone app as latest.json).
 # DWD keeps no public history, so this builds one. Public data only, no location involved.
 # The commit message contains [skip ci] on purpose: an archive commit must not start a Cloudflare build

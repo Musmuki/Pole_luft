@@ -10,7 +10,7 @@ Whole national data only, no location is sent. Source: Umweltbundesamt, Luftdate
 (https://luftdaten.umweltbundesamt.de), data "Datenlizenz Deutschland – Namensnennung – Version 2.0".
 UBA data are preliminary for the current year and may be corrected later; re-running a day overwrites it.
 
-  python tools/archive_uba.py                       # yesterday (the last complete day)
+  python tools/archive_uba.py                       # yesterday, and every gap of the last RETRY_DAYS days
   python tools/archive_uba.py 2025-08-07 2026-12-20 # backfill a range (fetched in month chunks)
 """
 import csv
@@ -28,14 +28,17 @@ API = "https://luftdaten.umweltbundesamt.de/api/air-data/v3/"
 UA = {"User-Agent": "pollen-luft-archive/1.0 (daily copy of public UBA open data)"}
 OUT = Path(__file__).resolve().parent.parent / "archive" / "uba"
 MIN_HOURS = 18
+RETRY_DAYS = 14      # the service is sometimes down for a day or answers with nothing; the daily run asks again this long
+DAILY_SECONDS = 240  # the daily run starts no new request after this time (the whole GitHub job has 10 minutes)
+MIN_STATION_LIST = 1000  # the full list has far more; a shorter answer never replaces the saved one
 # (column, component id, scope id): scope 1 = official daily mean, 2 = hourly mean, 4 = 8-hour running mean (hourly)
 SERIES = [("pm10", 1, 1), ("pm25", 9, 1), ("no2", 5, 2), ("o3", 3, 4)]
 
 
-def get(path, tries=4):
+def get(path, tries=4, timeout=180):
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(API + path, headers=UA), timeout=180) as r:
+            with urllib.request.urlopen(urllib.request.Request(API + path, headers=UA), timeout=timeout) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             if e.code == 410:   # UBA answers 410 when there is no data for the request
@@ -48,18 +51,22 @@ def get(path, tries=4):
         time.sleep(10 * (i + 1))
 
 
-def fetch_series(col, comp, scope, start, end):
+def fetch_series(col, comp, scope, start, end, tries=4, timeout=180):
     """{date: {station: [values]}} for one pollutant. An empty answer for a range is not trusted: the service
     sometimes answers large requests with no data (seen 2026-12-21: whole months missing at random), so the
-    range is split and asked again, down to single days. Only a single day may legitimately be empty."""
-    d = get(f"measures/json?date_from={start}&date_to={end}&time_from=1&time_to=24"
-            f"&component={comp}&scope={scope}&lang=de")
-    time.sleep(2)
-    data = d.get("data", {})
+    range is split and asked again, down to single days. A single empty day is asked three times (seen 2026-12-31:
+    PM2.5 of a complete day came back empty); after that it counts as empty."""
+    for _ in range(3 if start == end else 1):
+        d = get(f"measures/json?date_from={start}&date_to={end}&time_from=1&time_to=24"
+                f"&component={comp}&scope={scope}&lang=de", tries, timeout)
+        time.sleep(2)
+        data = d.get("data") or {}
+        if data:
+            break
     if not data and start < end:
         mid = start + (end - start) / 2
-        a = fetch_series(col, comp, scope, start, mid)
-        b = fetch_series(col, comp, scope, mid + timedelta(days=1), end)
+        a = fetch_series(col, comp, scope, start, mid, tries, timeout)
+        b = fetch_series(col, comp, scope, mid + timedelta(days=1), end, tries, timeout)
         return {**a, **b}
     out = defaultdict(lambda: defaultdict(list))
     for sid, vals in data.items():
@@ -69,11 +76,11 @@ def fetch_series(col, comp, scope, start, end):
     return out
 
 
-def fetch_range(start, end):
+def fetch_range(start, end, series=SERIES, tries=4, timeout=180):
     """{date: {station: {column: value}}} for start..end inclusive."""
     days = defaultdict(lambda: defaultdict(dict))
-    for col, comp, scope in SERIES:
-        for day, stations in fetch_series(col, comp, scope, start, end).items():
+    for col, comp, scope in series:
+        for day, stations in fetch_series(col, comp, scope, start, end, tries, timeout).items():
             for sid, vals in stations.items():
                 if scope == 1:
                     days[day][sid][col] = vals[0]
@@ -120,8 +127,16 @@ def completeness(start, end, min_stations=50):
 
 
 def write_stations():
-    s = get("stations/json?lang=de")
-    idx = s["indices"]
+    """Refresh the station list. A broken or short answer (seen 2026-12-24 and 12-31) leaves the saved list as it is."""
+    try:
+        s = get("stations/json?lang=de", tries=2, timeout=60)
+    except (OSError, ValueError) as e:
+        print(f"station list not refreshed: {e!r}")
+        return
+    idx = s.get("indices")
+    if not idx or len(s.get("data") or {}) < MIN_STATION_LIST:
+        print("station list not refreshed: incomplete answer, saved list kept")
+        return
     keep = ["station id", "station code", "station name", "station city", "station latitude", "station longitude",
             "station active from", "station active to", "station setting short name", "station type name"]
     OUT.mkdir(parents=True, exist_ok=True)
@@ -132,9 +147,38 @@ def write_stations():
             w.writerow([row[idx.index(k)] for k in keep])
 
 
+def daily(today):
+    """Yesterday plus what is still missing from the days before, each pollutant on its own: one failure loses nothing else."""
+    stop, yesterday = time.monotonic() + DAILY_SECONDS, (today - timedelta(days=1)).isoformat()
+    column = {"pm10": "pm10", "pm25": "pm25", "no2": "no2_mean", "o3": "o3_max8h"}
+    gaps = completeness(today - timedelta(days=RETRY_DAYS), today - timedelta(days=1))
+    todo = sorted(((day, s) for s in SERIES for day in gaps.get(column[s[0]], [])), key=lambda t: t[0], reverse=True)
+    for day, (col, comp, scope) in todo:
+        if time.monotonic() > stop:
+            print("time is up, the rest is tried tomorrow")
+            break
+        d = date.fromisoformat(day)
+        try:
+            days = fetch_range(d, d, [(col, comp, scope)], tries=2, timeout=60)
+        except (OSError, ValueError) as e:
+            print(f"{day} {col}: no answer ({e!r})")
+            continue
+        if days.get(day):
+            write_day(day, days[day])
+        print(f"{day} {col}: {len(days.get(day, {}))} stations")
+    left = completeness(today - timedelta(days=RETRY_DAYS), today - timedelta(days=1))
+    for c, missing in left.items():
+        print(f"STILL MISSING {c}: {', '.join(missing)}")
+    return 1 if all(yesterday in left.get(c, []) for c in column.values()) else 0
+
+
 def main(argv):
     today = datetime.now(ZoneInfo("Europe/Berlin")).date()
-    start = date.fromisoformat(argv[0]) if argv else today - timedelta(days=1)
+    if not argv:
+        code = daily(today)
+        write_stations()
+        return code
+    start = date.fromisoformat(argv[0])
     end = date.fromisoformat(argv[1]) if len(argv) > 1 else start
     write_stations()
     n = 0
